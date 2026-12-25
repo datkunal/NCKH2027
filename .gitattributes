@@ -1,0 +1,8 @@
+# Documents and figures must not be interpreted as text diffs.
+*.pdf binary
+*.png binary
+*.xlsx binary
+
+# Preserve byte-exact experiment snapshots and generated execution logs.
+feature_engineering/outputs/** -whitespace
+reports/logs/** -whitespace

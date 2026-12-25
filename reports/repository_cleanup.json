@@ -1,0 +1,297 @@
+{
+  "timestamp_utc": "2026-12-25T09:38:29.848921+00:00",
+  "actions": [
+    {
+      "action": "move",
+      "source": "feature_engineering_report_v1.pdf",
+      "destination": "reports/archive/feature_engineering_report_v1.pdf",
+      "sha256": "2404bde7746d649532cd544f26af1fdaf99b8153e8c020237ec23a8b127ed32b"
+    },
+    {
+      "action": "move",
+      "source": "02_Introduction_DML_Ahrens.pdf",
+      "destination": "feature_engineering/references/papers/02_Introduction_DML_Ahrens.pdf",
+      "sha256": "a659124219a8c6dec004fa2bae4718b03813b6d8717329131449a88f3f6aec64"
+    },
+    {
+      "action": "move",
+      "source": "12_Economic_Policy_Application_Tang_Zhou_2025.pdf",
+      "destination": "feature_engineering/references/papers/12_Economic_Policy_Application_Tang_Zhou_2025.pdf",
+      "sha256": "90264e46d79aa00c45440ef8bc81b469142c78f605d6272a4162ae63ae814b35"
+    },
+    {
+      "action": "remove",
+      "path": "feature_engineering_report_v2.pdf",
+      "bytes": 788139,
+      "sha256": "9e7ef53611b35885d803311294504ba932cbffcbc2f374f17874d8240bedeaa9",
+      "reason": "Byte-identical to the canonical Phase 2 output PDF"
+    },
+    {
+      "action": "remove",
+      "path": "feature_engineering_report_v2.tex",
+      "bytes": 54898,
+      "sha256": "60349755a13b63ff70425d212c16058b76a527ecbc8430c0be8a59210ae88c05",
+      "reason": "Canonical editable source and assets retained in Phase 2 outputs"
+    },
+    {
+      "action": "remove",
+      "path": "feature_engineering/deliverables.zip",
+      "bytes": 4009219,
+      "sha256": "e2718226c78bda38d18b609188fe9cebf839eaf5ece8ffc991e3041004b61eaa",
+      "reason": "Superseded by one consolidated delivery archive outside the repository"
+    },
+    {
+      "action": "remove",
+      "path": "feature_engineering/phase2_deliverables.zip",
+      "bytes": 11941853,
+      "sha256": "3eb6924b4951b7c5a9f0fb180406dd6d98efb12088afa67345501e7c6ccdc913",
+      "reason": "Superseded by one consolidated delivery archive outside the repository"
+    },
+    {
+      "action": "remove",
+      "path": "feature_engineering/references/ahrens_local.txt",
+      "bytes": 187041,
+      "sha256": "f0abf4f8c56bb4976b7c84d91b8f8977f8af11df8e53ac4f67d1141963b0d656",
+      "reason": "Temporary PDF text extraction; supplied papers and reading notes retained"
+    },
+    {
+      "action": "remove",
+      "path": "feature_engineering/references/tang_zhou_local.txt",
+      "bytes": 167322,
+      "sha256": "8f2d26e20cc5c1636e9756f72c7056c50a7a97b809efb775394b4096c775d812",
+      "reason": "Temporary PDF text extraction; supplied papers and reading notes retained"
+    },
+    {
+      "action": "remove",
+      "path": "feature_engineering/references/project_proposal.txt",
+      "bytes": 10593,
+      "sha256": "442c71542c3067683d7eeb7d18df086b936c6ee2e49f1cea3828956efee5205b",
+      "reason": "Temporary extraction; original project documents retained"
+    },
+    {
+      "action": "remove",
+      "path": "feature_engineering/outputs/phase2_console.log",
+      "bytes": 688,
+      "sha256": "8e1e3b3832154628cc6e8dcb09f2b70d09c8f7aed2039333ca741b67a7ce3923",
+      "reason": "Duplicate console output; canonical execution logs retained"
+    },
+    {
+      "action": "remove",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/feature_engineering_report_v2.aux",
+      "bytes": 6610,
+      "sha256": "b133b57ad1e6b5703acb8ded0224e1b69e80c43434879961bbd327172228d65e",
+      "reason": "XeLaTeX scratch; compilation logs retained under logs/"
+    },
+    {
+      "action": "remove",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/feature_engineering_report_v2.out",
+      "bytes": 2992,
+      "sha256": "bf3c5e58e9b368a5da350bfe349bf4feee368905b8bb871f90332f10e8cfdc5e",
+      "reason": "XeLaTeX scratch; compilation logs retained under logs/"
+    },
+    {
+      "action": "remove",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/feature_engineering_report_v2.log",
+      "bytes": 29625,
+      "sha256": "780bbdc943243e18a5610ce12f1e19db9071f71e79dc8d8a0fe14ddd64327a7f",
+      "reason": "XeLaTeX scratch; compilation logs retained under logs/"
+    },
+    {
+      "action": "relocate_environment",
+      "source": "feature_engineering/.venv",
+      "destination": "/data/mi/CAUSUALML/.venvs/nckh2027",
+      "compatibility_symlink": true
+    },
+    {
+      "action": "remove",
+      "path": "feature_engineering/__pycache__/run_pipeline.cpython-312.pyc",
+      "bytes": 7226,
+      "sha256": "707a9e2ff6e00e8b8527510f5b45fa77e53e6940b4e754eda954fb340bc6699a",
+      "reason": "Python bytecode cache"
+    },
+    {
+      "action": "remove",
+      "path": "feature_engineering/__pycache__/prepare_inputs.cpython-312.pyc",
+      "bytes": 2457,
+      "sha256": "4c0063b2370d76f0383a37fb8dd7fe00d0e29bc1e383c852df7e99404a407beb",
+      "reason": "Python bytecode cache"
+    },
+    {
+      "action": "remove",
+      "path": "feature_engineering/src/__pycache__/dag.cpython-312.pyc",
+      "bytes": 12531,
+      "sha256": "175b68f85e6ec017492a479ca3ba1579797119706c61c90a2f2d8aadea2684ed",
+      "reason": "Python bytecode cache"
+    },
+    {
+      "action": "remove",
+      "path": "feature_engineering/src/__pycache__/delivery.cpython-312.pyc",
+      "bytes": 29715,
+      "sha256": "ba336c35e2db697d90d2dd24b3a5072c84241fa26aee17e2c36f848cf1e7cbe7",
+      "reason": "Python bytecode cache"
+    },
+    {
+      "action": "remove",
+      "path": "feature_engineering/src/__pycache__/reports.cpython-312.pyc",
+      "bytes": 37221,
+      "sha256": "f11f2615500025571f41c2e0b12edc6c447f52809617e81662812b0c52a5e87a",
+      "reason": "Python bytecode cache"
+    },
+    {
+      "action": "remove",
+      "path": "feature_engineering/src/__pycache__/modeling.cpython-312.pyc",
+      "bytes": 28992,
+      "sha256": "116b59dc34ff092d9b7a17898fc76027f892664c0073d0ddce2c68e73b91ba0b",
+      "reason": "Python bytecode cache"
+    },
+    {
+      "action": "remove",
+      "path": "feature_engineering/src/__pycache__/data_pipeline.cpython-312.pyc",
+      "bytes": 23723,
+      "sha256": "f73a6a98e794f393d51cd917ebb71b52c4c94c39685236f09131431004f0ab9f",
+      "reason": "Python bytecode cache"
+    },
+    {
+      "action": "remove",
+      "path": "feature_engineering/phase2/__pycache__/interpretation.cpython-312.pyc",
+      "bytes": 11546,
+      "sha256": "e6b55c0de91df08b1784f01f30aa5bff3724774f0d9c4bb39c4897657dad9697",
+      "reason": "Python bytecode cache"
+    },
+    {
+      "action": "remove",
+      "path": "feature_engineering/phase2/__pycache__/report.cpython-312.pyc",
+      "bytes": 65885,
+      "sha256": "bda9c3ab33b41b1cd288c3b9eaa482a27b9f21f48c28d28ed9aa476009141167",
+      "reason": "Python bytecode cache"
+    },
+    {
+      "action": "remove",
+      "path": "feature_engineering/phase2/__pycache__/analysis.cpython-312.pyc",
+      "bytes": 32846,
+      "sha256": "affebbb8acd0b1131dcd667503095358cb1019d06fd9ae2c582d8d20fae0652b",
+      "reason": "Python bytecode cache"
+    },
+    {
+      "action": "remove",
+      "path": "feature_engineering/phase2/__pycache__/modeling.cpython-312.pyc",
+      "bytes": 30297,
+      "sha256": "baec28e75f3a0e5607673f096718a5a88d9bdf5eed275ad68dfbcb41bfbfc15d",
+      "reason": "Python bytecode cache"
+    },
+    {
+      "action": "remove",
+      "path": "feature_engineering/phase2/__pycache__/run.cpython-312.pyc",
+      "bytes": 10080,
+      "sha256": "be4533344685d73c8f93b4fee4c27dba919bc0efdf17ff95f2f4acc65a08a49e",
+      "reason": "Python bytecode cache"
+    },
+    {
+      "action": "remove",
+      "path": "feature_engineering/phase2/__pycache__/test_phase2.cpython-312.pyc",
+      "bytes": 21547,
+      "sha256": "d052763d471bdbb866b8632aca99fc5ae8a0a35d9ebd15c55bffd24c122dd4f3",
+      "reason": "Python bytecode cache"
+    },
+    {
+      "action": "remove",
+      "path": "feature_engineering/phase2/__pycache__/design.cpython-312.pyc",
+      "bytes": 23687,
+      "sha256": "c2330d15288108c4ee6466cfbe78aadd6c56051e42666b0e2bcba24c3ad4a547",
+      "reason": "Python bytecode cache"
+    },
+    {
+      "action": "remove",
+      "path": "feature_engineering/tests/__pycache__/test_pipeline.cpython-312.pyc",
+      "bytes": 15730,
+      "sha256": "40c3048e86f6b8db54e548bf91278088551ceee14d1e6c5b97241be190c02279",
+      "reason": "Python bytecode cache"
+    }
+  ],
+  "removed_bytes": 17552463,
+  "protected_sha256": {
+    "original_data_process": {
+      ".gitignore": "36ecf1aeb34ebe6d952f71bfcd53d90a492a8f02c91713ec79219165aa6bde1e",
+      "requirements.txt": "87d97a7806566ca6623194b0c3e28c43bc22ce49d8fff29ef3abbeb56d27305f",
+      "scripts/02_check_base.py": "3f194a007fcd2737c5cc8fcb5116d78598ed4ad1e9febd9ad32e14b3b5fde0d6",
+      "scripts/03_clean.py": "bcce56befa6c5fc6fb9f3cc1830eab311ffa9631a1b0399896587db693bc15ad",
+      "scripts/01_build_base.py": "3e3b99a7652e72e331863226168fffcfdd805fded0506c80f3a775e76a26bd7e",
+      "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/eda.py": "61635015ea955894591dabfaf01f65585e313850273ed10fce14021d0ea293d1",
+      "notebooks/02_eda_processed.ipynb": "ab65e674f41f94f2f8bf1c5b3e3abffa95ff80fac2cb761d61a7d45cd2b8ac33",
+      "notebooks/01_eda_base.ipynb": "1fe247a2401b44eaea99115e7ac66882ae7728f2291f8f7f9b85724084030969",
+      "data/processed/observations_clean.csv": "724a20953acd6d6ac630d50b7843d8aaedccccf61004c064d71fa2973067ca80",
+      "data/processed/panel_clean.csv": "a871a17f32b78d8bad1bf71c0e95b615330ad2422827681ca1ed1263d115bcc4",
+      "data/processed/corrections.csv": "e1f4fb43af2158d3b94864769de7896fa36d1e21f670444e43cf851548a5366a",
+      "data/raw/GSO_Sach_63_tinh_2015_18.pdf": "3f5cebbc5eba892c0f82498e02f9748b86bda18cc4ffe795ca1ecd5e710d25fe",
+      "data/raw/GSO_Sach_63_tinh_2020_24.pdf": "14f79697314b45906a41a39b3f24c0ac3c1596b79d8511037facab8be220d28c",
+      "data/raw/GSO_Sach_63_tinh_2016_21.pdf": "45aa77ccf47b122ebf4f36cd3f6c92e759ecb06c0cdeecdb500a60482d46ecb0",
+      "data/interim/base/observations.csv": "fd9be5c44e7ad0fe025be074964e3f05f021ad941d75cf89c218ff0cd09c0886",
+      "data/interim/base/panel_wide.csv": "d0a42ebd112cee4290dc818ac0607860d752567e2c71ec17163dee6739aac69f",
+      "data/interim/base/provinces.csv": "237e60b15286539704dcf6a0f9a6e255d692243ff601bddaafce1d0e927683b2",
+      "data/interim/base/indicators.csv": "ac14058934af3b92b5b40800313450aef49ab29e3efceb63ffac0663340eac4d",
+      "data/interim/extracted/gso_extracted.xlsx": "c537863f2443427dc95d23c74622a54ee8e2d4909e4efa88496b7c15f18ceec4"
+    },
+    "feature_engineering/outputs/regularization_feature_engineering": {
+      "oof_predictions.csv": "07af6a149c5d5bf613e3795988af3a34465ff7c9a3c1e609e11d64fe333dd010",
+      "engineered_dataset_standardized.csv": "ae474ec318bd320a0751191b2acf6cccba255c241446a4d31701f113dee5736e",
+      "outer_fold_metrics.csv": "893d6b5dddf0058ed1ec62f9d9008994be4bc0f26e53c59310486394289f9ae7",
+      "accounting_identities_audit.csv": "acdcb9631c7171fedc46a56194dee09e6f1e52a4ab4d1eb724cccb068e59fe96",
+      "overlap_diagnostics.csv": "8528e75415f0570f1fe996457bc4d205f7299e98c74d7750e28c31b296265209",
+      "report_render_receipt.json": "85e36988fc6021e0f1f1686eb645c17343192e67fd492e5f3fef01238c6c0e20",
+      "data_dictionary.csv": "59b0556cf226563e04712796edc885919d790cc8d102c162797bf875a92937d7",
+      "regularization_cv_solver_diagnostics.csv": "b2b7d8a805dcc1b261f2e3c6cde4a24ceff6259c036119f40ededa1341f653dc",
+      "engineered_dataset.csv": "fa447b2c76c8b534e99a761dec6dfcc008e5408415f8bee721edb8217e466412",
+      "preprocessing_config.json": "64956887e0ee4b321f8cd2901f9b32472745e7f711d61264abf8b03bfc4cb66e",
+      "selected_features.json": "e5baaf5421c753b5a4b3fdc815e6b182d24f817a94145c2dcd9ec758ca6b92dc",
+      "engineered_dataset_economic_scale.csv": "74290018614b07f8815a1f0f87734c1050d70ecf721a30a60fb532df037f4d7a",
+      "coefficients.csv": "b7cd91e215f3d4cbbd7ac1cfef90fd7cdf53cc8191f48f59a5e5b93d779c16ae",
+      "evaluation_state.json": "e6b3389b3f30f225a37acac2ef18a87809b05ddbbe82bbbad7cf2a53d717029c",
+      "transformation_ledger.csv": "211d0902bce6bed0bbf425c73b3d0707ab9e307e41dcb23d77aaef1929f82c5d",
+      "raw_variable_profile.csv": "a26b7b7e8184d43d798f43907c1f009d9a2d3f671faeac743a8ee5bc39030980",
+      "experiment_comparison.csv": "711ff9682c4e30ba773bf6f59ccebc66e9ae430bf14743c96e851e257cadf63d",
+      "candidate_features_unimputed.csv": "ed8dbfdebd2db0b9e8a3f0b86fed48bc877c0402cb2121b705e87d30099d750c",
+      "high_correlations_audit.csv": "4270f29468b86056e8c945f4e6fae52803958ddab48ddb0f66d45a944b3a1f2b",
+      "causal_forest_results.csv": "08437418eec026ff29db26290bcdb59d7bd210f648a4ab5c04ba2ff115a4d23f",
+      "raw_causal_roles_audit.csv": "19b30b23022f5864127fff2c8233e900246fd32b708888adc40d8ec33cd56acc",
+      "final_refit_hyperparameters.csv": "869cff1245da6058ead5fec71895774dc24227be83d9c588adc0f06fd0909d72",
+      "alignment_audit.csv": "aed24fad8719355f3e26df333e4b9eb6f558cdd967d40dcbf933bcb78fa40558",
+      "data_audit.json": "d1a473e2ef349b3c02c01ef2572f12c4dd65588df3e306f82c4cb5b6dc96f117",
+      "economic_interpretation.md": "d6d3cfb569183e21047198ed15e2e1a5d162ec1e7d837f812f5608bf4ee87849",
+      "long_indicator_profile.csv": "e5edbc972abf24e9f889547e6a8b4d12c795a43924ae601d67e6ef70b62c6716",
+      "final_refit_coefficients.csv": "3a847463bc47b13f24067288758b1d479204a34fee2ed271c2cf19901e202d9c",
+      "regularization_oof_metrics.csv": "b95a322dd360ad8ffede4b190067cee1bdae6cf6b40f949174467d58ea4a50b3",
+      "feature_selection_results.csv": "f4a23dcc0806974ddfaab731d73aba540cd08c9eb46d3e3720f622d6beadc5e1",
+      "feature_engineering_metrics.csv": "c33886112fb381114561c8b755ba940b235a81e58c723a9df6a8dd7867a572bc",
+      "hyperparameters.csv": "5c73186d2fdcc8ccf64684108a59e894f67616f6e6da212de1cac195f8486a0f",
+      "feature_engineering_report.md": "acba8129951666fc7399f1300a2e137aa9fa7a0d0aee8b41131c5fb877c4e5b0",
+      "engineered_dataset_before_imputation.csv": "283f36d45109dc1e398ad061bf3a48d65119501dd07edfddeaffb52d54054a27",
+      "reproducibility_validation.json": "eac7e32977da9de5b5ded7ffedccfae1526c9f402cd955b1dac363a466514852",
+      "dml_results.csv": "0231fc39b9fa91f07c46450ef40fa6b3b1efb5cb9e9ccfd7a1041f5b3444eb5b",
+      "aligned_dataset_audit.csv": "2c6c5ddcdcb63b81042f1bb8f12fd4c11aba15885982188bc5484adc35404a84",
+      "fold_assignments.csv": "ca5bdaa9889a8204ef8ad7de85990cc9f2839702952cb3644a88fc8d5ddd47bf",
+      "run_manifest.json": "e6f675e376b69f91022211ca0ad736651ca71d289f056d60682e9a71240732a2",
+      "forest_feature_importance.csv": "104ff997313be9f83e536eb4680dd7a62ab0c123a66d0bebdafe85aa12c3f281",
+      "DELIVERY_STATUS.md": "025d2c047b17edff82816fe7121c1c4c22815dda1bcfc886bbf19b2b3a051402",
+      "feature_engineering_report.pdf": "428215193b6f99bb300a90cf8a24f49a76f2dfea0a76c0719e860aa4cc6b973f",
+      "figures/data_diagnostics.png": "6772208d5b5d8b23ed328e97c04bce6b505c726e7b8f1cee77dd00cec100f7ab",
+      "figures/heterogeneity_selection.png": "54296ae7403f4731fba20a038a8892bcff707a7c78759d15fb32c0ea5a2f68e9",
+      "figures/r_loss_comparison.png": "358933ef30d9d4837bafc46e2925c2271331a06053e50836fc75b026ad7b7948",
+      "logs/console.log": "a4e08741908cb13236dd07d040a4eda0349ae7b9f0b39ede0ece6f18a640a2b0",
+      "logs/development_notes.md": "e590f0ab0d76d8a668d97202f7fcda5c5e8fe4230cb0e050cc847093386f8f53",
+      "logs/validation.log": "25ba77cbe5ab0f460f85dce7fb5f151a21fd0a96bffff278416c800298ad7f17",
+      "logs/execution.log": "a4e08741908cb13236dd07d040a4eda0349ae7b9f0b39ede0ece6f18a640a2b0",
+      "dag/dag_source.dot": "4915f5bc16fba68b2e01c2cc376715f1e9e4857407e773c31788003855b7fe14",
+      "dag/initial_dag.png": "9a9c02b343ba46242bd3091799d5bc350a168b93e568438c9e8de5b52ea59ff8",
+      "dag/dag_explanation.md": "d537482ee3062457fbad18b1f4073b875233cd832804e81413be6f2d0b5caa51",
+      "dag/final_dag.pdf": "61f8e060bbdba3fb3256572901181c55b775a262a0873ee0dfa32a41fc9e3069",
+      "dag/final_dag.png": "4adaea34b971314c576e7a674e9ef1ab20dbd12dfe8352d955d9c067a2e119d4",
+      "dag/detailed_dag_source.dot": "1bb1ff86bfad4fb3523de1a8f8f51ccd49280a963ea7ace1f7a51032ec359764",
+      "dag/dag_edges.csv": "b816c44c6eb19f163726bba6f97199ab20d825a8bf138f8517244f08335c21a3",
+      "dag/variable_node_mapping.csv": "07d45a80ff42d1b39fbc0f07b833a8ada41baf4d908715993e04898168f5e206",
+      "dag/dag_nodes.csv": "8ec255193a02c8775aca886e671716c6d624f4fbb9b2b9b5f5520bf234c9955c"
+    }
+  },
+  "protected_unchanged": true,
+  "note": "Historical Phase 2 package/validation receipts describe the earlier delivery; this ledger records subsequent organization and scratch-file removal."
+}

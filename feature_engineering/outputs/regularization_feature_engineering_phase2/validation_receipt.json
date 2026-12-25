@@ -1,0 +1,22 @@
+{
+  "validated_at_utc": "2026-12-25T09:29:57.545745+00:00",
+  "automated_tests": 11,
+  "tests_passed": true,
+  "pdf_pages": 17,
+  "report_sections": 18,
+  "root_tex_compiles": true,
+  "layout_log_issues": [],
+  "visual_review_pages": [
+    1,
+    11,
+    13,
+    15,
+    16
+  ],
+  "visual_review": "Compared v1/v2 title and typography; checked results/sensitivity tables, economic review, enlarged detailed DAG and WP statuses.",
+  "pdf_sha256": "9e7ef53611b35885d803311294504ba932cbffcbc2f374f17874d8240bedeaa9",
+  "source_sha256": "60349755a13b63ff70425d212c16058b76a527ecbc8430c0be8a59210ae88c05",
+  "phase1_preserved": true,
+  "original_preserved": true,
+  "interpretation": "Engineering validation; not approval of causal identification or economic assumptions."
+}

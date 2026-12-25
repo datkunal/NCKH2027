@@ -1,0 +1,285 @@
+{
+  "timestamp_utc": "2026-12-25T09:58:52.144142+00:00",
+  "archive": "/data/mi/CAUSUALML/archive/NCKH2027_working_notes_20261225",
+  "actions": [
+    {
+      "action": "archive",
+      "source": "feature_engineering/task_specification.md",
+      "destination": "/data/mi/CAUSUALML/archive/NCKH2027_working_notes_20261225/feature_engineering/task_specification.md",
+      "sha256": "9474eafc30dd4e755983caea3992236c309344d2d33b230eb4b2ff987e1e25b3"
+    },
+    {
+      "action": "archive",
+      "source": "feature_engineering/phase2/task_specification.md",
+      "destination": "/data/mi/CAUSUALML/archive/NCKH2027_working_notes_20261225/feature_engineering/phase2/task_specification.md",
+      "sha256": "222ba2a7b87ea5768e9437e282db03ff3cfab05f4a2ca6239abac11edab257c8"
+    },
+    {
+      "action": "archive",
+      "source": "feature_engineering/final/clean_repository.py",
+      "destination": "/data/mi/CAUSUALML/archive/NCKH2027_working_notes_20261225/feature_engineering/final/clean_repository.py",
+      "sha256": "96889783d25b374d72f3d2d044b9c2e2c8d60bfe2d55558b6c5d9db8a031b423"
+    },
+    {
+      "action": "archive",
+      "source": "feature_engineering/phase2/package_delivery.py",
+      "destination": "/data/mi/CAUSUALML/archive/NCKH2027_working_notes_20261225/feature_engineering/phase2/package_delivery.py",
+      "sha256": "2f59d4eaa29d6b95133657b8d66442d78cadb58e11b6081156b734bbc73171d4"
+    },
+    {
+      "action": "archive",
+      "source": "reports/delivery_inventory.json",
+      "destination": "/data/mi/CAUSUALML/archive/NCKH2027_working_notes_20261225/reports/delivery_inventory.json",
+      "sha256": "366aeb14cea70791a1ab6fbf2050362c235f4a9b66ece96c52ce10232af20fc5"
+    },
+    {
+      "action": "archive",
+      "source": "reports/package_receipt.json",
+      "destination": "/data/mi/CAUSUALML/archive/NCKH2027_working_notes_20261225/reports/package_receipt.json",
+      "sha256": "3023f9a5e44e6b436dd37982a3113983c8875e81e864ac9b9a39a90499da8821"
+    },
+    {
+      "action": "archive",
+      "source": "feature_engineering/outputs/regularization_feature_engineering_phase2/delivery_inventory.json",
+      "destination": "/data/mi/CAUSUALML/archive/NCKH2027_working_notes_20261225/feature_engineering/outputs/regularization_feature_engineering_phase2/delivery_inventory.json",
+      "sha256": "289bf3234ccdb3e6205578030e1f36267cd8c170c2002f1b59362fab22a0a686"
+    },
+    {
+      "action": "archive",
+      "source": "feature_engineering/outputs/regularization_feature_engineering_phase2/package_receipt.json",
+      "destination": "/data/mi/CAUSUALML/archive/NCKH2027_working_notes_20261225/feature_engineering/outputs/regularization_feature_engineering_phase2/package_receipt.json",
+      "sha256": "acb627a162c85dcfbbd4f01e876418cca88f245d2849f6733e288b3f468a66f8"
+    },
+    {
+      "action": "archive",
+      "source": "feature_engineering/outputs/regularization_feature_engineering_phase2/logs/root_tex_compile.log",
+      "destination": "/data/mi/CAUSUALML/archive/NCKH2027_working_notes_20261225/feature_engineering/outputs/regularization_feature_engineering_phase2/logs/root_tex_compile.log",
+      "sha256": "b5b4ed3aa860dd587be0235aaf12c3564d3e47f876560cfbb626752d728be364"
+    },
+    {
+      "action": "archive",
+      "source": "feature_engineering/outputs/regularization_feature_engineering_phase2/logs/validation.log",
+      "destination": "/data/mi/CAUSUALML/archive/NCKH2027_working_notes_20261225/feature_engineering/outputs/regularization_feature_engineering_phase2/logs/validation.log",
+      "sha256": "defd30c645104c6a3ea831cde1f359790e85d2df643fb9500a451e96a7321b3c"
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/accounting_identities_audit.csv",
+      "target": "../regularization_feature_engineering/accounting_identities_audit.csv",
+      "sha256": "acdcb9631c7171fedc46a56194dee09e6f1e52a4ab4d1eb724cccb068e59fe96",
+      "bytes_replaced": 344151
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/raw_variable_profile.csv",
+      "target": "../regularization_feature_engineering/raw_variable_profile.csv",
+      "sha256": "a26b7b7e8184d43d798f43907c1f009d9a2d3f671faeac743a8ee5bc39030980",
+      "bytes_replaced": 4362
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/high_correlations_audit.csv",
+      "target": "../regularization_feature_engineering/high_correlations_audit.csv",
+      "sha256": "4270f29468b86056e8c945f4e6fae52803958ddab48ddb0f66d45a944b3a1f2b",
+      "bytes_replaced": 2049
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/raw_causal_roles_audit.csv",
+      "target": "../regularization_feature_engineering/raw_causal_roles_audit.csv",
+      "sha256": "19b30b23022f5864127fff2c8233e900246fd32b708888adc40d8ec33cd56acc",
+      "bytes_replaced": 14635
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/alignment_audit.csv",
+      "target": "../regularization_feature_engineering/alignment_audit.csv",
+      "sha256": "aed24fad8719355f3e26df333e4b9eb6f558cdd967d40dcbf933bcb78fa40558",
+      "bytes_replaced": 18229
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/data_audit.json",
+      "target": "../regularization_feature_engineering/data_audit.json",
+      "sha256": "d1a473e2ef349b3c02c01ef2572f12c4dd65588df3e306f82c4cb5b6dc96f117",
+      "bytes_replaced": 1716
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/long_indicator_profile.csv",
+      "target": "../regularization_feature_engineering/long_indicator_profile.csv",
+      "sha256": "e5edbc972abf24e9f889547e6a8b4d12c795a43924ae601d67e6ef70b62c6716",
+      "bytes_replaced": 25174
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/aligned_dataset_audit.csv",
+      "target": "../regularization_feature_engineering/aligned_dataset_audit.csv",
+      "sha256": "2c6c5ddcdcb63b81042f1bb8f12fd4c11aba15885982188bc5484adc35404a84",
+      "bytes_replaced": 369804
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/missingness_40pct/fold_assignments.csv",
+      "target": "../../regularization_feature_engineering/fold_assignments.csv",
+      "sha256": "ca5bdaa9889a8204ef8ad7de85990cc9f2839702952cb3644a88fc8d5ddd47bf",
+      "bytes_replaced": 22928
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/primary/fold_assignments.csv",
+      "target": "../../regularization_feature_engineering/fold_assignments.csv",
+      "sha256": "ca5bdaa9889a8204ef8ad7de85990cc9f2839702952cb3644a88fc8d5ddd47bf",
+      "bytes_replaced": 22928
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/missingness_80pct/fold_assignments.csv",
+      "target": "../../regularization_feature_engineering/fold_assignments.csv",
+      "sha256": "ca5bdaa9889a8204ef8ad7de85990cc9f2839702952cb3644a88fc8d5ddd47bf",
+      "bytes_replaced": 22928
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/economic_causal_review_all_candidates.csv",
+      "target": "data_dictionary.csv",
+      "sha256": "9f7b08369d4d9d3537a9010ff0e5ca2d1253e25002e2289942aea204d8b97e04",
+      "bytes_replaced": 84906
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/lasso_exploratory_refit.csv",
+      "target": "engineered_dataset.csv",
+      "sha256": "d0869e1482742677a80dd7c056672a80451236b0c17ef77ece2544ac67f6d086",
+      "bytes_replaced": 194648
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/missingness_40pct/experiment_comparison.csv",
+      "target": "../experiment_comparison.csv",
+      "sha256": "ebeb46969e78d4a8afa11345ea41612b5987cf113029024efec542809d9415af",
+      "bytes_replaced": 1667
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/primary/experiment_comparison.csv",
+      "target": "../experiment_comparison.csv",
+      "sha256": "ebeb46969e78d4a8afa11345ea41612b5987cf113029024efec542809d9415af",
+      "bytes_replaced": 1667
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/candidate_features_unimputed.csv",
+      "target": "candidate_features_phase2.csv",
+      "sha256": "083537a151fe9d73e217f40623aea82f2a70a6ea865a5ef3ac2ad2c062640527",
+      "bytes_replaced": 667756
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/lasso_before_imputation.csv",
+      "target": "engineered_dataset_before_imputation.csv",
+      "sha256": "92a3158b74e610d4cc9ea1df7ec8fdbecbd6cdc87d073d3ebb4ebdb132dbb049",
+      "bytes_replaced": 191778
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/figures/data_diagnostics.png",
+      "target": "../../regularization_feature_engineering/figures/data_diagnostics.png",
+      "sha256": "6772208d5b5d8b23ed328e97c04bce6b505c726e7b8f1cee77dd00cec100f7ab",
+      "bytes_replaced": 85470
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/dag/initial_dag.png",
+      "target": "../../regularization_feature_engineering/dag/initial_dag.png",
+      "sha256": "9a9c02b343ba46242bd3091799d5bc350a168b93e568438c9e8de5b52ea59ff8",
+      "bytes_replaced": 165968
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/missingness_40pct/oof_predictions.csv",
+      "target": "../primary/oof_predictions.csv",
+      "sha256": "828295138e6d4db5f40f33f661e9c43a444ff2f3947595757df9ec8c47205a24",
+      "bytes_replaced": 663930
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/missingness_40pct/outer_fold_metrics.csv",
+      "target": "../primary/outer_fold_metrics.csv",
+      "sha256": "a7358152778ba42cb539e95f76cf89b9bf9da7b4369ede7d221890be78356af6",
+      "bytes_replaced": 1766
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/missingness_40pct/overlap_diagnostics.csv",
+      "target": "../primary/overlap_diagnostics.csv",
+      "sha256": "477acfdbd92b1868344a558815c13a5987cebd5a81b75d988a4d3b82e8ec20ad",
+      "bytes_replaced": 1630
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/missingness_40pct/regularization_cv_solver_diagnostics.csv",
+      "target": "../primary/regularization_cv_solver_diagnostics.csv",
+      "sha256": "220133222c4ad063be3c7dc1419caf0625d189449f3a79ac01130e508b5df4a9",
+      "bytes_replaced": 90875
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/missingness_40pct/coefficients.csv",
+      "target": "../primary/coefficients.csv",
+      "sha256": "cb6be35fed9289f1e9ed2d9d385939a3a56957a508ef2802108371ded8a07bb3",
+      "bytes_replaced": 164703
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/missingness_40pct/causal_forest_results.csv",
+      "target": "../primary/causal_forest_results.csv",
+      "sha256": "f62df106666c13f792fdad600e4c906d48ffc79cd937ef0d692a7dc95792a3f3",
+      "bytes_replaced": 3595
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/missingness_40pct/hyperparameters.csv",
+      "target": "../primary/hyperparameters.csv",
+      "sha256": "96a425a2b509f5ffedcc4e63fdca1bbbea7e375f31448ddd790926f74a12f2ca",
+      "bytes_replaced": 3881
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/missingness_40pct/dml_results.csv",
+      "target": "../primary/dml_results.csv",
+      "sha256": "332f47acd53f26337001843433257e5bdabbbb91e3718c9e9779a97bfd4ff044",
+      "bytes_replaced": 2941
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/missingness_40pct/forest_feature_importance.csv",
+      "target": "../primary/forest_feature_importance.csv",
+      "sha256": "a01981c0cae8efa0d2f57def7530b8212cf0d1bf3f48683dcc0232c7fdf44406",
+      "bytes_replaced": 58939
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/logs/xelatex_pass2.log",
+      "target": "xelatex_pass1.log",
+      "sha256": "54f2a904891b111df7aeff807d3c8fd1e9b4c94da22d2579f60530a38a9da5d6",
+      "bytes_replaced": 6719
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/dag/detailed_dag_edges.csv",
+      "target": "dag_edges.csv",
+      "sha256": "25cba6baeea5d664907c08fb75a5f7232a5098a841b7633b5b8f5c1a62b34ee5",
+      "bytes_replaced": 10379
+    },
+    {
+      "action": "deduplicate",
+      "path": "feature_engineering/outputs/regularization_feature_engineering_phase2/dag/detailed_dag_nodes.csv",
+      "target": "dag_nodes.csv",
+      "sha256": "e5846e431c7f278447fa2b31928e149fa73fec9639d19254c8a5011ed08f850f",
+      "bytes_replaced": 19614
+    }
+  ],
+  "original_and_phase1_bytes_unchanged": true,
+  "relative_links_only": true
+}

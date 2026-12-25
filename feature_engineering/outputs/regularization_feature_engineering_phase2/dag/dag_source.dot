@@ -1,0 +1,22 @@
+digraph G {
+rankdir=LR;
+node [shape=box];
+C [label="Pre-treatment context X(t-1)"];
+H [label="Investment history D(t-1)"];
+R [label="Region + calendar"];
+U [label="Unobserved province/time shocks"];
+D [label="State investment share D(t)"];
+M [label="Infrastructure / productivity after D"];
+Y [label="Total real GRDP growth Y(t+1)"];
+C -> D [style=dashed];
+C -> Y [style=dashed];
+H -> D [style=dashed];
+H -> Y [style=dashed];
+R -> D [style=dashed];
+R -> Y [style=dashed];
+U -> D [style=dashed];
+U -> Y [style=dashed];
+D -> M [style=dashed];
+M -> Y [style=dashed];
+D -> Y [style=dashed];
+}

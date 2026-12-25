@@ -1,59 +1,65 @@
-# NCKH 2027
+# NCKH2027 — Regularization-based Feature Engineering
 
-Dự án nghiên cứu sử dụng dữ liệu bảng (panel) kinh tế – xã hội của 63 tỉnh, thành phố Việt Nam giai đoạn 2015–2024, phương pháp chính là causal forest.
+Nghiên cứu tỷ trọng vốn đầu tư khu vực Nhà nước năm t và tăng trưởng GRDP thực
+năm t+1 trên dữ liệu 63 tỉnh, 2015–2024. Unit of analysis là tỉnh–năm; không có
+sector model. Báo cáo final tổng hợp toàn bộ công việc và kết quả của v1/v2.
 
-## Cấu trúc thư mục
+## Đọc và sử dụng kết quả
 
-```
-NCKH 2027/
-├── README.md                  giới thiệu dự án (file này)
-├── requirements.txt           thư viện Python và phiên bản
-├── data/
-│   ├── raw/                   3 ấn phẩm PDF của Tổng cục Thống kê – không sửa
-│   ├── interim/
-│   │   ├── extracted/         gso_extracted.xlsx – số liệu trích xuất từ 3 PDF
-│   │   └── base/              bộ dữ liệu nền: provinces, indicators, observations, panel_wide
-│   ├── processed/             panel_clean, observations_clean (đã làm sạch) + corrections (nhật ký sửa)
-│   └── model/                 dữ liệu đầu vào cho mô hình
-├── src/                       hàm dùng chung (eda.py: hàm cho hai notebook EDA)
-├── scripts/                   code tạo dữ liệu, chạy theo số thứ tự
-├── notebooks/                 01_eda_base, 02_eda_processed (cùng cấu trúc); sau này: mô hình cơ sở, causal forest
-├── outputs/                   kết quả mô hình đã chạy (không đưa lên Git)
-├── reports/
-│   ├── figures/               biểu đồ đưa vào bài
-│   └── tables/                bảng kết quả đưa vào bài
-└── docs/
-    ├── references/            tài liệu tham khảo
-    ├── proposal/              đề cương
-    └── manuscript/            bản thảo
-```
+- **[Báo cáo final PDF](reports/feature_engineering_report_final.pdf)** và
+  [editable LaTeX](reports/feature_engineering_report_final.tex).
+- [Source, commands và hướng dẫn chọn dataset](feature_engineering/README.md).
+- [Kết quả hiện tại — Phase 2](feature_engineering/outputs/regularization_feature_engineering_phase2/).
+- [Trạng thái công việc, kiểm tra và cleanup](reports/README.md).
 
-Sơ đồ trên bao gồm cả các thư mục dự kiến dùng ở các bước sau. Repo không giữ
-file `.gitkeep`, nên các thư mục rỗng sẽ không xuất hiện khi clone. Tạo thư mục
-khi cần; ví dụ, chạy `mkdir -p data/model` trước khi lưu dữ liệu feature engineering.
+Đề xuất gọn provisional: **Lasso 33 inputs** (21 economic + 12 design controls).
+Full 94 và Elastic Net 34 được giữ để đối chiếu. Full có primary R-loss thấp nhất;
+CF temporal sensitivity không ủng hộ một bộ giảm chiều thắng ổn định. Các giả định
+causal và protected economic core vẫn cần mentor xác nhận.
 
-## Luồng dữ liệu
+## Cấu trúc chính
 
-```
-data/raw (PDF) → data/interim/extracted → data/interim/base → data/processed → data/model
-```
-
-Mỗi bước được tạo từ bước trước bằng script; không sửa tay dữ liệu ở bất kỳ bước nào. Muốn thay đổi thì sửa script rồi chạy lại.
-
-## Cài đặt
-
-```
-pip install -r requirements.txt
+```text
+NCKH2027/
+├── AGENTS.md
+├── original_data_process/       snapshot gốc: dữ liệu, scripts, notebooks; không sửa
+├── feature_engineering/
+│   ├── data/input/              các bản sao đầu vào có provenance/hashes
+│   ├── src/, tests/             implementation và checks Phase 1
+│   ├── phase2/                  review, validation và sensitivity Phase 2
+│   ├── final/                   dựng report final, validation, packaging, cleanup
+│   ├── references/              supplied papers và reading notes
+│   ├── outputs/
+│   │   ├── regularization_feature_engineering/         Phase 1 được bảo toàn
+│   │   └── regularization_feature_engineering_phase2/  datasets/kết quả hiện tại
+│   └── requirements*.txt        dependency constraints/lock
+└── reports/
+    ├── feature_engineering_report_final.pdf/.tex
+    ├── archive/                báo cáo v1 tham chiếu giữ nguyên
+    ├── logs/                   compile và validation logs final
+    └── *.json                  provenance, validation và cleanup ledgers
 ```
 
-## Chạy lại từ đầu
+Dữ liệu gốc luôn giữ nguyên trong `original_data_process/`. Mọi xử lý thực hiện
+trên bản sao trong `feature_engineering/`, theo [AGENTS.md](AGENTS.md).
+Bản v2 PDF/TeX được giữ tại thư mục outputs Phase 2 cùng assets tương ứng.
+Các file tạm, cache và ZIP/PDF trùng đã dọn; bản bàn giao ZIP tổng hợp ở thư mục
+`../deliverables/` ngoài repo; đường dẫn/hashes ở
+`../deliverables/NCKH2027_package_receipt.json` sau khi đóng gói.
+Môi trường cài sẵn nằm ngoài repo, `.venv` là liên kết tương thích được Git ignore.
 
-| Bước | Lệnh | Kết quả |
-|---|---|---|
-| 1 | `python scripts/01_build_base.py` | Tạo bộ dữ liệu nền trong `data/interim/base/` |
-| 2 | `python scripts/02_check_base.py --pdf` | Kiểm tra bộ dữ liệu nền và đối chiếu ngẫu nhiên với PDF |
-| 3 | `python scripts/03_clean.py` | Làm sạch, ghi `panel_clean.csv`, `observations_clean.csv` và nhật ký `corrections.csv` vào `data/processed/` |
+## Tái tạo báo cáo mà không chạy lại experiments
 
-## Nguồn dữ liệu
+```bash
+PYTHONDONTWRITEBYTECODE=1 feature_engineering/.venv/bin/python feature_engineering/final/build_report.py
+PYTHONDONTWRITEBYTECODE=1 feature_engineering/.venv/bin/python feature_engineering/final/validate_delivery.py
+```
 
-Tổng cục Thống kê. *Tư liệu kinh tế – xã hội 63 tỉnh, thành phố trực thuộc trung ương*, các ấn phẩm giai đoạn 2015–2018, 2015–2021 và 2020–2024. Hà Nội: NXB Thống kê.
+Cần XeLaTeX và Latin Modern để dựng final PDF. Xem hướng dẫn cài dependencies,
+chạy models và điều kiện sử dụng dataset trong `feature_engineering/README.md`.
+Nhánh làm việc và bàn giao: `regularization`. Dữ liệu gốc, source, báo cáo final
+và research artifacts được version-control trên nhánh này.
+
+Các CSV/ảnh có nội dung trùng sử dụng liên kết tương đối nội bộ repo; mọi tên
+file cần cho pipeline vẫn truy cập được. Tài liệu giao việc và receipts cũ không
+cần cho tái lập đã chuyển ra archive ngoài repo; xem `reports/publish_cleanup.json`.

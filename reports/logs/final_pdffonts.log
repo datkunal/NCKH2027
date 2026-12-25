@@ -1,0 +1,22 @@
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+JNOZYA+LMRoman17-Regular-Identity-H  CID Type 0C       Identity-H       yes yes yes      4  0
+DXSVFO+LMRoman12-Regular-Identity-H  CID Type 0C       Identity-H       yes yes yes      6  0
+PCGKJV+LMRoman10-Regular-Identity-H  CID Type 0C       Identity-H       yes yes yes      8  0
+EVKLOI+LMMono10-Regular-Identity-H   CID Type 0C       Identity-H       yes yes yes     10  0
+HTCOIW+LMRoman10-Bold-Identity-H     CID Type 0C       Identity-H       yes yes yes     12  0
+PMAHKV+LMRoman10-Italic-Identity-H   CID Type 0C       Identity-H       yes yes yes     14  0
+FTUHIZ+LMRoman12-Bold-Identity-H     CID Type 0C       Identity-H       yes yes yes     16  0
+GWYQTZ+CMMI10                        Type 1C           Builtin          yes yes yes     18  0
+YEAUKG+CMR10                         Type 1C           Builtin          yes yes yes     19  0
+KMDJEK+CMSY10                        Type 1C           Builtin          yes yes no      24  0
+NPKYRC+LMRoman8-Regular-Identity-H   CID Type 0C       Identity-H       yes yes yes     25  0
+EAWTNL+CMMI8                         Type 1C           Builtin          yes yes yes     27  0
+PGLBMR+CMEX10                        Type 1C           Builtin          yes yes no      28  0
+AGBBRP+CMR8                          Type 1C           Builtin          yes yes yes     29  0
+ZTLVYD+CMSY8                         Type 1C           Builtin          yes yes yes     39  0
+NGGHRA+MSBM10                        Type 1C           Builtin          yes yes yes     58  0
+DJQUMS+LMRoman6-Regular-Identity-H   CID Type 0C       Identity-H       yes yes yes     59  0
+UISGLH+CMR6                          Type 1C           Builtin          yes yes yes     61  0
+MWZONG+CMMI7                         Type 1C           Builtin          yes yes yes     94  0
+TUKKSC+CMSY7                         Type 1C           Builtin          yes yes yes     95  0

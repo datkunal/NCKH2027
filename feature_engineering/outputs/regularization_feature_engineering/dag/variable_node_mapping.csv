@@ -1,0 +1,106 @@
+feature_name,dag_node,causal_role,high_level_node,recommended
+lag__log1p_area_total,Population and urbanization,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_population,Population and urbanization,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_population_urban,Population and urbanization,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_population_density,Population and urbanization,candidate confounder/prognostic; unconfirmed,C,False
+lag__sex_ratio,Population and urbanization,candidate confounder/prognostic; unconfirmed,C,True
+lag__birth_rate,Population and urbanization,candidate confounder/prognostic; unconfirmed,C,True
+lag__death_rate,Population and urbanization,candidate confounder/prognostic; unconfirmed,C,True
+lag__tfr,Population and urbanization,candidate confounder/prognostic; unconfirmed,C,True
+lag__infant_mortality,Population and urbanization,candidate confounder/prognostic; unconfirmed,C,False
+lag__in_migration_rate,Population and urbanization,candidate confounder/prognostic; unconfirmed,C,False
+lag__out_migration_rate,Population and urbanization,candidate confounder/prognostic; unconfirmed,C,True
+lag__life_expectancy,Population and urbanization,candidate confounder/prognostic; unconfirmed,C,False
+lag__literacy_rate,Population and urbanization,candidate confounder/prognostic; unconfirmed,C,True
+lag__log1p_labor_force,Labor and employment,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_employed,Labor and employment,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_employed_agri,Labor and employment,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_employed_ind,Labor and employment,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_employed_serv,Labor and employment,candidate confounder/prognostic; unconfirmed,C,False
+lag__trained_labor_rate,Labor and employment,candidate confounder/prognostic; unconfirmed,C,True
+lag__unemployment_rate,Labor and employment,candidate confounder/prognostic; unconfirmed,C,True
+lag__underemployment_rate,Labor and employment,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_grdp_current,Historical economic performance,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_grdp_current_agri,Economic structure,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_grdp_current_ind,Economic structure,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_grdp_current_serv,Economic structure,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_grdp_current_tax,Economic structure,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_grdp_real,Historical economic performance,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_grdp_real_agri,Economic structure,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_grdp_real_ind,Economic structure,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_grdp_real_serv,Economic structure,candidate confounder/prognostic; unconfirmed,C,False
+lag__grdp_growth_index,Historical economic performance,candidate confounder/prognostic; unconfirmed,C,True
+lag__log1p_budget_rev_domestic,Fiscal capacity,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_budget_exp_dev_invest,Fiscal capacity,candidate confounder/prognostic; unconfirmed,C,True
+lag__log1p_social_ins_members,Human capital and social conditions,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_health_ins_members,Human capital and social conditions,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_unemp_ins_members,Human capital and social conditions,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_invest_total,Investment and capital,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_invest_state,Investment and capital,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_invest_nonstate,Investment and capital,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_invest_fdi,Foreign direct investment,candidate confounder/prognostic; unconfirmed,C,True
+lag__log1p_fdi_projects,Foreign direct investment,candidate confounder/prognostic; unconfirmed,C,True
+lag__signedlog_fdi_registered_usd,Foreign direct investment,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_firms_new,Enterprise development,candidate confounder/prognostic; unconfirmed,C,True
+lag__log1p_firms_active,Enterprise development,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_firm_workers,Enterprise development,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_firm_capital,Enterprise development,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_firm_avg_income,Enterprise development,candidate confounder/prognostic; unconfirmed,C,False
+lag__signedlog_firm_profit,Enterprise development,candidate confounder/prognostic; unconfirmed,C,True
+lag__log1p_coops,Enterprise development,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_household_biz,Enterprise development,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_household_biz_workers,Enterprise development,candidate confounder/prognostic; unconfirmed,C,False
+lag__industrial_production_index,Economic structure,candidate confounder/prognostic; unconfirmed,C,True
+lag__log1p_retail_goods,Enterprise development,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_retail_accom_food,Enterprise development,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_passengers,Infrastructure,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_freight,Infrastructure,candidate confounder/prognostic; unconfirmed,C,True
+lag__log1p_housing_floor_area,Infrastructure,candidate confounder/prognostic; unconfirmed,C,True
+lag__log1p_fishery_output,Economic structure,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_timber_output,Economic structure,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_fixed_phone_subs,Infrastructure,candidate confounder/prognostic; unconfirmed,C,True
+lag__log1p_mobile_subs,Infrastructure,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_internet_subs,Infrastructure,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_preschool_students,Human capital and social conditions,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_schools,Human capital and social conditions,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_classes,Human capital and social conditions,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_teachers,Human capital and social conditions,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_students,Human capital and social conditions,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_hospitals,Human capital and social conditions,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_hospital_beds,Human capital and social conditions,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_doctors,Human capital and social conditions,candidate confounder/prognostic; unconfirmed,C,False
+lag__doctors_per_10k,Human capital and social conditions,candidate confounder/prognostic; unconfirmed,C,False
+lag__beds_per_10k,Human capital and social conditions,candidate confounder/prognostic; unconfirmed,C,False
+lag__vaccination_rate,Human capital and social conditions,candidate confounder/prognostic; unconfirmed,C,True
+lag__log1p_income_per_capita_month,Human capital and social conditions,candidate confounder/prognostic; unconfirmed,C,False
+lag__poverty_rate,Human capital and social conditions,candidate confounder/prognostic; unconfirmed,C,False
+lag__log1p_grdp_pc,Historical economic performance,candidate confounder/prognostic; unconfirmed,C,True
+lag__log1p_grdp_real_pc,Historical economic performance,candidate confounder/prognostic; unconfirmed,C,True
+lag__log1p_labor_productivity,Labor and employment,candidate confounder/prognostic; unconfirmed,C,False
+lag__grdp_deflator,Historical economic performance,candidate confounder/prognostic; unconfirmed,C,True
+lag__urbanization_rate,Population and urbanization,candidate confounder/prognostic; unconfirmed,C,True
+lag__invest_to_grdp,Investment and capital,candidate confounder/prognostic; unconfirmed,C,True
+lag__invest_fdi_to_grdp,Foreign direct investment,candidate confounder/prognostic; unconfirmed,C,False
+lag__budget_rev_domestic_to_grdp,Fiscal capacity,candidate confounder/prognostic; unconfirmed,C,True
+lag__budget_exp_dev_invest_to_grdp,Fiscal capacity,candidate confounder/prognostic; unconfirmed,C,True
+lag__internet_per_100,Infrastructure,candidate confounder/prognostic; unconfirmed,C,False
+lag__students_per_teacher,Human capital and social conditions,candidate confounder/prognostic; unconfirmed,C,True
+lag__grdp_real_growth,Historical economic performance,candidate confounder/prognostic; unconfirmed,C,False
+lag__share_grdp_agri,Economic structure,candidate confounder/prognostic; unconfirmed,C,False
+lag__share_grdp_ind,Economic structure,candidate confounder/prognostic; unconfirmed,C,True
+lag__share_grdp_serv,Economic structure,candidate confounder/prognostic; unconfirmed,C,True
+lag__share_employed_agri,Labor and employment,candidate confounder/prognostic; unconfirmed,C,False
+lag__share_employed_ind,Labor and employment,candidate confounder/prognostic; unconfirmed,C,True
+lag__state_investment_share,Investment and capital,candidate confounder/prognostic; unconfirmed,H,True
+region_MRD,Region and calendar,"design control, not confirmed economic confounder",R,True
+region_NCC,Region and calendar,"design control, not confirmed economic confounder",R,True
+region_NMM,Region and calendar,"design control, not confirmed economic confounder",R,True
+region_RRD,Region and calendar,"design control, not confirmed economic confounder",R,True
+region_SE,Region and calendar,"design control, not confirmed economic confounder",R,True
+treatment_year_2017,Region and calendar,"design control, not confirmed economic confounder",R,True
+treatment_year_2018,Region and calendar,"design control, not confirmed economic confounder",R,True
+treatment_year_2019,Region and calendar,"design control, not confirmed economic confounder",R,True
+treatment_year_2020,Region and calendar,"design control, not confirmed economic confounder",R,True
+treatment_year_2021,Region and calendar,"design control, not confirmed economic confounder",R,True
+treatment_year_2022,Region and calendar,"design control, not confirmed economic confounder",R,True
+treatment_year_2023,Region and calendar,"design control, not confirmed economic confounder",R,True

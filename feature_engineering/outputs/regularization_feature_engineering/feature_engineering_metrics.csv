@@ -1,0 +1,4 @@
+feature_set,final_refit_n_features,mean_outer_n_features,feature_reduction_ratio,pairwise_jaccard_union_stability,outcome_selection_jaccard,treatment_selection_jaccard,lasso_en_final_jaccard
+full,103,103.0,0.0,1.0,NA,NA,0.813953488372093
+lasso,35,38.5,0.6601941747572815,0.5966854322051098,0.32190693038061463,0.39358576331339756,0.813953488372093
+elastic_net,43,38.0,0.5825242718446602,0.5777196345632016,0.36877964046041856,0.39200841697199756,0.813953488372093

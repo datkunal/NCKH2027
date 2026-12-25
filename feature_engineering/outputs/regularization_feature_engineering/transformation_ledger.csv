@@ -1,0 +1,94 @@
+feature_name,formula,source_variables,source_formula,unit,time,purpose
+lag__log1p_area_total,log1p(value_in_original_units); negative values -> NA,area_total,identity,Nghìn ha,t-1,compress scale while retain economic meaning
+lag__log1p_population,log1p(value_in_original_units); negative values -> NA,population,identity,Nghìn người,t-1,compress scale while retain economic meaning
+lag__log1p_population_urban,log1p(value_in_original_units); negative values -> NA,population_urban,identity,Nghìn người,t-1,compress scale while retain economic meaning
+lag__log1p_population_density,log1p(value_in_original_units); negative values -> NA,population_density,identity,Người/km2,t-1,compress scale while retain economic meaning
+lag__sex_ratio,identity,sex_ratio,identity,Số nam/100 nữ,t-1,pre-treatment contextual predictor
+lag__birth_rate,identity,birth_rate,identity,‰,t-1,pre-treatment contextual predictor
+lag__death_rate,identity,death_rate,identity,‰,t-1,pre-treatment contextual predictor
+lag__tfr,identity,tfr,identity,Số con/phụ nữ,t-1,pre-treatment contextual predictor
+lag__infant_mortality,identity,infant_mortality,identity,Trẻ em dưới 1 tuổi tử vong/1000 trẻ em sinh ra sống,t-1,pre-treatment contextual predictor
+lag__in_migration_rate,identity,in_migration_rate,identity,‰,t-1,pre-treatment contextual predictor
+lag__out_migration_rate,identity,out_migration_rate,identity,‰,t-1,pre-treatment contextual predictor
+lag__life_expectancy,identity,life_expectancy,identity,Năm,t-1,pre-treatment contextual predictor
+lag__literacy_rate,identity,literacy_rate,identity,%,t-1,pre-treatment contextual predictor
+lag__log1p_labor_force,log1p(value_in_original_units); negative values -> NA,labor_force,identity,Nghìn người,t-1,compress scale while retain economic meaning
+lag__log1p_employed,log1p(value_in_original_units); negative values -> NA,employed,identity,Nghìn người,t-1,compress scale while retain economic meaning
+lag__log1p_employed_agri,log1p(value_in_original_units); negative values -> NA,employed_agri,identity,,t-1,compress scale while retain economic meaning
+lag__log1p_employed_ind,log1p(value_in_original_units); negative values -> NA,employed_ind,identity,,t-1,compress scale while retain economic meaning
+lag__log1p_employed_serv,log1p(value_in_original_units); negative values -> NA,employed_serv,identity,,t-1,compress scale while retain economic meaning
+lag__trained_labor_rate,identity,trained_labor_rate,identity,%,t-1,pre-treatment contextual predictor
+lag__unemployment_rate,identity,unemployment_rate,identity,%,t-1,pre-treatment contextual predictor
+lag__underemployment_rate,identity,underemployment_rate,identity,%,t-1,pre-treatment contextual predictor
+lag__log1p_grdp_current,log1p(value_in_original_units); negative values -> NA,grdp_current,identity,Tỷ đồng,t-1,compress scale while retain economic meaning
+lag__log1p_grdp_current_agri,log1p(value_in_original_units); negative values -> NA,grdp_current_agri,identity,Tỷ đồng,t-1,compress scale while retain economic meaning
+lag__log1p_grdp_current_ind,log1p(value_in_original_units); negative values -> NA,grdp_current_ind,identity,Tỷ đồng,t-1,compress scale while retain economic meaning
+lag__log1p_grdp_current_serv,log1p(value_in_original_units); negative values -> NA,grdp_current_serv,identity,Tỷ đồng,t-1,compress scale while retain economic meaning
+lag__log1p_grdp_current_tax,log1p(value_in_original_units); negative values -> NA,grdp_current_tax,identity,Tỷ đồng,t-1,compress scale while retain economic meaning
+lag__log1p_grdp_real,log1p(value_in_original_units); negative values -> NA,grdp_real,identity,Tỷ đồng,t-1,compress scale while retain economic meaning
+lag__log1p_grdp_real_agri,log1p(value_in_original_units); negative values -> NA,grdp_real_agri,identity,Tỷ đồng,t-1,compress scale while retain economic meaning
+lag__log1p_grdp_real_ind,log1p(value_in_original_units); negative values -> NA,grdp_real_ind,identity,Tỷ đồng,t-1,compress scale while retain economic meaning
+lag__log1p_grdp_real_serv,log1p(value_in_original_units); negative values -> NA,grdp_real_serv,identity,Tỷ đồng,t-1,compress scale while retain economic meaning
+lag__grdp_growth_index,identity,grdp_growth_index,identity,%,t-1,pre-treatment contextual predictor
+lag__log1p_budget_rev_domestic,log1p(value_in_original_units); negative values -> NA,budget_rev_domestic,identity,Tỷ đồng,t-1,compress scale while retain economic meaning
+lag__log1p_budget_exp_dev_invest,log1p(value_in_original_units); negative values -> NA,budget_exp_dev_invest,identity,Tỷ đồng,t-1,compress scale while retain economic meaning
+lag__log1p_social_ins_members,log1p(value_in_original_units); negative values -> NA,social_ins_members,identity,Nghìn người,t-1,compress scale while retain economic meaning
+lag__log1p_health_ins_members,log1p(value_in_original_units); negative values -> NA,health_ins_members,identity,Nghìn người,t-1,compress scale while retain economic meaning
+lag__log1p_unemp_ins_members,log1p(value_in_original_units); negative values -> NA,unemp_ins_members,identity,Nghìn người,t-1,compress scale while retain economic meaning
+lag__log1p_invest_total,log1p(value_in_original_units); negative values -> NA,invest_total,identity,Tỷ đồng,t-1,compress scale while retain economic meaning
+lag__log1p_invest_state,log1p(value_in_original_units); negative values -> NA,invest_state,identity,Tỷ đồng,t-1,compress scale while retain economic meaning
+lag__log1p_invest_nonstate,log1p(value_in_original_units); negative values -> NA,invest_nonstate,identity,Tỷ đồng,t-1,compress scale while retain economic meaning
+lag__log1p_invest_fdi,log1p(value_in_original_units); negative values -> NA,invest_fdi,identity,Tỷ đồng,t-1,compress scale while retain economic meaning
+lag__log1p_fdi_projects,log1p(value_in_original_units); negative values -> NA,fdi_projects,identity,Dự án,t-1,compress scale while retain economic meaning
+lag__signedlog_fdi_registered_usd,sign(value)*log1p(abs(value)),fdi_registered_usd,identity,Triệu đô la Mỹ,t-1,compress scale while retain economic meaning
+lag__log1p_firms_new,log1p(value_in_original_units); negative values -> NA,firms_new,identity,Doanh nghiệp,t-1,compress scale while retain economic meaning
+lag__log1p_firms_active,log1p(value_in_original_units); negative values -> NA,firms_active,identity,Doanh nghiệp,t-1,compress scale while retain economic meaning
+lag__log1p_firm_workers,log1p(value_in_original_units); negative values -> NA,firm_workers,identity,Người,t-1,compress scale while retain economic meaning
+lag__log1p_firm_capital,log1p(value_in_original_units); negative values -> NA,firm_capital,identity,Tỷ đồng,t-1,compress scale while retain economic meaning
+lag__log1p_firm_avg_income,log1p(value_in_original_units); negative values -> NA,firm_avg_income,identity,Nghìn đồng,t-1,compress scale while retain economic meaning
+lag__signedlog_firm_profit,sign(value)*log1p(abs(value)),firm_profit,identity,Tỷ đồng,t-1,compress scale while retain economic meaning
+lag__log1p_coops,log1p(value_in_original_units); negative values -> NA,coops,identity,HTX,t-1,compress scale while retain economic meaning
+lag__log1p_household_biz,log1p(value_in_original_units); negative values -> NA,household_biz,identity,Cơ sở,t-1,compress scale while retain economic meaning
+lag__log1p_household_biz_workers,log1p(value_in_original_units); negative values -> NA,household_biz_workers,identity,Người,t-1,compress scale while retain economic meaning
+lag__industrial_production_index,identity,industrial_production_index,identity,%,t-1,pre-treatment contextual predictor
+lag__log1p_retail_goods,log1p(value_in_original_units); negative values -> NA,retail_goods,identity,Tỷ đồng,t-1,compress scale while retain economic meaning
+lag__log1p_retail_accom_food,log1p(value_in_original_units); negative values -> NA,retail_accom_food,identity,Tỷ đồng,t-1,compress scale while retain economic meaning
+lag__log1p_passengers,log1p(value_in_original_units); negative values -> NA,passengers,identity,Triệu lượt người,t-1,compress scale while retain economic meaning
+lag__log1p_freight,log1p(value_in_original_units); negative values -> NA,freight,identity,Nghìn tấn,t-1,compress scale while retain economic meaning
+lag__log1p_housing_floor_area,log1p(value_in_original_units); negative values -> NA,housing_floor_area,identity,Nghìn m2,t-1,compress scale while retain economic meaning
+lag__log1p_fishery_output,log1p(value_in_original_units); negative values -> NA,fishery_output,identity,Tấn,t-1,compress scale while retain economic meaning
+lag__log1p_timber_output,log1p(value_in_original_units); negative values -> NA,timber_output,identity,Nghìn m3,t-1,compress scale while retain economic meaning
+lag__log1p_fixed_phone_subs,log1p(value_in_original_units); negative values -> NA,fixed_phone_subs,identity,Nghìn thuê bao,t-1,compress scale while retain economic meaning
+lag__log1p_mobile_subs,log1p(value_in_original_units); negative values -> NA,mobile_subs,identity,Nghìn thuê bao,t-1,compress scale while retain economic meaning
+lag__log1p_internet_subs,log1p(value_in_original_units); negative values -> NA,internet_subs,identity,Nghìn thuê bao,t-1,compress scale while retain economic meaning
+lag__log1p_preschool_students,log1p(value_in_original_units); negative values -> NA,preschool_students,identity,Nghìn học sinh,t-1,compress scale while retain economic meaning
+lag__log1p_schools,log1p(value_in_original_units); negative values -> NA,schools,identity,Trường,t-1,compress scale while retain economic meaning
+lag__log1p_classes,log1p(value_in_original_units); negative values -> NA,classes,identity,Lớp,t-1,compress scale while retain economic meaning
+lag__log1p_teachers,log1p(value_in_original_units); negative values -> NA,teachers,identity,Người,t-1,compress scale while retain economic meaning
+lag__log1p_students,log1p(value_in_original_units); negative values -> NA,students,identity,Nghìn học sinh,t-1,compress scale while retain economic meaning
+lag__log1p_hospitals,log1p(value_in_original_units); negative values -> NA,hospitals,identity,Cơ sở,t-1,compress scale while retain economic meaning
+lag__log1p_hospital_beds,log1p(value_in_original_units); negative values -> NA,hospital_beds,identity,Giường,t-1,compress scale while retain economic meaning
+lag__log1p_doctors,log1p(value_in_original_units); negative values -> NA,doctors,identity,Người,t-1,compress scale while retain economic meaning
+lag__doctors_per_10k,identity,doctors_per_10k,identity,Người,t-1,pre-treatment contextual predictor
+lag__beds_per_10k,identity,beds_per_10k,identity,Giường,t-1,pre-treatment contextual predictor
+lag__vaccination_rate,identity,vaccination_rate,identity,%,t-1,pre-treatment contextual predictor
+lag__log1p_income_per_capita_month,log1p(value_in_original_units); negative values -> NA,income_per_capita_month,identity,Nghìn đồng,t-1,compress scale while retain economic meaning
+lag__poverty_rate,identity,poverty_rate,identity,%,t-1,pre-treatment contextual predictor
+lag__log1p_grdp_pc,log1p(value_in_original_units); negative values -> NA,grdp_pc,grdp_current/population,Triệu đồng/người,t-1,compress scale while retain economic meaning
+lag__log1p_grdp_real_pc,log1p(value_in_original_units); negative values -> NA,grdp_real_pc,grdp_real/population,Triệu đồng/người; giá 2010,t-1,compress scale while retain economic meaning
+lag__log1p_labor_productivity,log1p(value_in_original_units); negative values -> NA,labor_productivity,grdp_real/employed,Triệu đồng/người; giá 2010,t-1,compress scale while retain economic meaning
+lag__grdp_deflator,identity,grdp_deflator,100*grdp_current/grdp_real,2010=100,t-1,pre-treatment contextual predictor
+lag__urbanization_rate,identity,urbanization_rate,100*population_urban/population,%,t-1,pre-treatment contextual predictor
+lag__invest_to_grdp,identity,invest_to_grdp,100*invest_total/grdp_current,%,t-1,pre-treatment contextual predictor
+lag__invest_fdi_to_grdp,identity,invest_fdi_to_grdp,100*invest_fdi/grdp_current,%,t-1,pre-treatment contextual predictor
+lag__budget_rev_domestic_to_grdp,identity,budget_rev_domestic_to_grdp,100*budget_rev_domestic/grdp_current,%,t-1,pre-treatment contextual predictor
+lag__budget_exp_dev_invest_to_grdp,identity,budget_exp_dev_invest_to_grdp,100*budget_exp_dev_invest/grdp_current,%,t-1,pre-treatment contextual predictor
+lag__internet_per_100,identity,internet_per_100,100*internet_subs/population,Thuê bao/100 dân,t-1,pre-treatment contextual predictor
+lag__students_per_teacher,identity,students_per_teacher,1000*students/teachers,Học sinh/giáo viên,t-1,pre-treatment contextual predictor
+lag__grdp_real_growth,identity,grdp_real_growth,100*(grdp_real_t/grdp_real_t_minus_1-1),%,t-1,pre-treatment contextual predictor
+lag__share_grdp_agri,100*grdp_current_agri/grdp_current,grdp_current_agri;grdp_current,ratio,%,t-1,scale-free composition/history control
+lag__share_grdp_ind,100*grdp_current_ind/grdp_current,grdp_current_ind;grdp_current,ratio,%,t-1,scale-free composition/history control
+lag__share_grdp_serv,100*grdp_current_serv/grdp_current,grdp_current_serv;grdp_current,ratio,%,t-1,scale-free composition/history control
+lag__share_employed_agri,100*employed_agri/employed,employed_agri;employed,ratio,%,t-1,scale-free composition/history control
+lag__share_employed_ind,100*employed_ind/employed,employed_ind;employed,ratio,%,t-1,scale-free composition/history control
+lag__state_investment_share,100*invest_state/invest_total,invest_state;invest_total,ratio,%,t-1,scale-free composition/history control

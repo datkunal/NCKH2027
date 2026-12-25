@@ -1,0 +1,9 @@
+.venv/
+.venv
+__pycache__/
+data/input/
+*.zip
+*.aux
+*.out
+references/*_local.txt
+references/project_proposal.txt

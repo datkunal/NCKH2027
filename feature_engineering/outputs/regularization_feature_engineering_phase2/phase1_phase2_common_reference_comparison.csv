@@ -1,0 +1,13 @@
+feature_set,common_r_loss,phase,model
+elastic_net,12.04545864746118,Phase 1,DML
+full,12.043729204621318,Phase 1,DML
+lasso,12.059959829769292,Phase 1,DML
+elastic_net,12.178223006279646,Phase 1,CF
+full,12.124077147210967,Phase 1,CF
+lasso,12.181435345089328,Phase 1,CF
+elastic_net,12.085683801449731,Phase 2,DML
+full,12.06361964211862,Phase 2,DML
+lasso,12.084584277965464,Phase 2,DML
+elastic_net,12.18483421109625,Phase 2,CF
+full,12.142591055570897,Phase 2,CF
+lasso,12.193897210005266,Phase 2,CF

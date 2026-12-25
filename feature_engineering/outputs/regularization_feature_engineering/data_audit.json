@@ -1,0 +1,72 @@
+{
+  "raw_rows": 630,
+  "raw_columns": 97,
+  "provinces": 63,
+  "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "balanced": true,
+  "duplicates": 0,
+  "long_rows": 193055,
+  "long_duplicates": 0,
+  "aligned_rows": 504,
+  "treatment_years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "outcome_years": [
+    2017.0,
+    2018.0,
+    2019.0,
+    2020.0,
+    2021.0,
+    2022.0,
+    2023.0,
+    2024.0
+  ],
+  "candidate_features": 105,
+  "design_controls": [
+    "region_MRD",
+    "region_NCC",
+    "region_NMM",
+    "region_RRD",
+    "region_SE",
+    "treatment_year_2017",
+    "treatment_year_2018",
+    "treatment_year_2019",
+    "treatment_year_2020",
+    "treatment_year_2021",
+    "treatment_year_2022",
+    "treatment_year_2023"
+  ],
+  "confirmed_mandatory_economic_confounders": [],
+  "mandatory_review": "No confirmed mandatory economic confounders; region/year are design controls only",
+  "high_correlation_pairs": 30,
+  "outcome_definition": "CT0064 official real-GRDP development index(t+1) minus 100; NOT level-ratio by default",
+  "treatment_definition": "100*CT0376/CT0375 at t; proposal aligned but precise composition/intervention requires confirmation",
+  "outcome_disagreement_gt_5pp": 8,
+  "outcome_max_disagreement": 62.21110280916197,
+  "preliminary_outcomes": 120,
+  "series_break_observations": 4466,
+  "preliminary_observations": 20499,
+  "scope": "all 87 existing panel economic variables + six ratios + calendar/region; not all 1458 long-form indicators",
+  "exclusion_reasons": {
+    ";no_exact_t_minus_1_covariates": 63,
+    "no_exact_t_plus_1_outcome;missing_outcome": 63
+  }
+}

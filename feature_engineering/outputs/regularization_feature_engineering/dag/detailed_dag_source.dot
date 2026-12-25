@@ -1,0 +1,21 @@
+digraph Detailed {
+rankdir=LR;
+node [shape=box];
+D [label="D(t)"]; Y [label="Y(t+1)"];
+X0 [label="urbanization(t-1)"];
+X0 -> D [style=dashed];
+X0 -> Y [style=dashed];
+X1 [label="real GRDP per capita(t-1)"];
+X1 -> D [style=dashed];
+X1 -> Y [style=dashed];
+X2 [label="trained labor(t-1)"];
+X2 -> D [style=dashed];
+X2 -> Y [style=dashed];
+X3 [label="investment/GRDP(t-1)"];
+X3 -> D [style=dashed];
+X3 -> Y [style=dashed];
+X4 [label="industry share(t-1)"];
+X4 -> D [style=dashed];
+X4 -> Y [style=dashed];
+D -> Y [style=dashed];
+}

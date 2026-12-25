@@ -1,0 +1,51 @@
+{
+  "seeds": [
+    20261225,
+    20261226
+  ],
+  "outer_folds": 3,
+  "inner_folds": 3,
+  "alphas": [
+    1.0,
+    0.5,
+    0.2,
+    0.1,
+    0.05,
+    0.02,
+    0.01,
+    0.005,
+    0.002
+  ],
+  "elastic_net_l1_ratios": [
+    0.2,
+    0.5,
+    0.8
+  ],
+  "max_missing_fraction": 0.6,
+  "selection_tolerance": 1e-06,
+  "solver_max_iter": 50000,
+  "solver_tolerance": 1e-05,
+  "nuisance_forest": {
+    "n_estimators": 120,
+    "min_samples_leaf": 10,
+    "max_depth": 6,
+    "max_features": 1.0,
+    "n_jobs": 1
+  },
+  "causal_forest": {
+    "n_estimators": 400,
+    "min_samples_leaf": 12,
+    "max_depth": 5,
+    "max_features": "sqrt",
+    "max_samples": 0.45,
+    "honest": true,
+    "inference": false,
+    "fit_intercept": false,
+    "min_var_fraction_leaf": 0.01,
+    "n_jobs": 1
+  },
+  "recommendation_rule": "protected_core_compact_tradeoff_with_full_alternative",
+  "outcome_definition": "official_real_grdp_growth_index_t_plus_1_minus_100",
+  "treatment_definition": "100_times_invest_state_t_divided_by_invest_total_t",
+  "estimand_status": "exploratory_conditional_partial_slope_requires_identification_review"
+}

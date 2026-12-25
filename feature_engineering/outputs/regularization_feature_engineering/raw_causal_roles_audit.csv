@@ -1,0 +1,98 @@
+variable,role,same_year_eligibility,reason
+province_id,identifier,metadata/audit only,predetermined temporal design; causal review still required
+province_name,identifier,metadata/audit only,predetermined temporal design; causal review still required
+region,design context,metadata/audit only,predetermined temporal design; causal review still required
+year,design context,metadata/audit only,predetermined temporal design; causal review still required
+area_total,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+population,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+population_urban,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+population_density,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+sex_ratio,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+birth_rate,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+death_rate,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+tfr,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+infant_mortality,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+in_migration_rate,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+out_migration_rate,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+life_expectancy,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+literacy_rate,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+labor_force,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+employed,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+employed_agri,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+employed_ind,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+employed_serv,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+trained_labor_rate,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+unemployment_rate,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+underemployment_rate,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+grdp_current,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+grdp_current_agri,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+grdp_current_ind,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+grdp_current_serv,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+grdp_current_tax,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+grdp_real,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+grdp_real_agri,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+grdp_real_ind,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+grdp_real_serv,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+grdp_growth_index,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+budget_rev_domestic,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+budget_exp_dev_invest,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+social_ins_members,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+health_ins_members,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+unemp_ins_members,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+invest_total,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+invest_state,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+invest_nonstate,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+invest_fdi,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+fdi_projects,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+fdi_registered_usd,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+firms_new,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+firms_active,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+firm_workers,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+firm_capital,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+firm_avg_income,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+firm_profit,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+coops,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+household_biz,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+household_biz_workers,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+industrial_production_index,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+retail_goods,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+retail_accom_food,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+passengers,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+freight,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+housing_floor_area,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+fishery_output,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+timber_output,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+fixed_phone_subs,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+mobile_subs,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+internet_subs,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+preschool_students,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+schools,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+classes,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+teachers,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+students,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+hospitals,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+hospital_beds,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+doctors,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+doctors_per_10k,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+beds_per_10k,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+vaccination_rate,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+income_per_capita_month,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+poverty_rate,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+grdp_pc,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+grdp_real_pc,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+labor_productivity,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+grdp_deflator,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+urbanization_rate,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+invest_to_grdp,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+invest_fdi_to_grdp,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+budget_rev_domestic_to_grdp,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+budget_exp_dev_invest_to_grdp,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+internet_per_100,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+students_per_teacher,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+grdp_real_growth,economic candidate only at lag t-1,excluded as contemporaneous economic control,predetermined temporal design; causal review still required
+post2020,audit-only quality flag,metadata/audit only,predetermined temporal design; causal review still required
+covid,audit-only quality flag,metadata/audit only,predetermined temporal design; causal review still required
+has_preliminary,audit-only quality flag,metadata/audit only,predetermined temporal design; causal review still required
+has_break,audit-only quality flag,metadata/audit only,predetermined temporal design; causal review still required
+break_vars,audit-only quality flag,metadata/audit only,predetermined temporal design; causal review still required
+corrected_vars,audit-only quality flag,metadata/audit only,predetermined temporal design; causal review still required

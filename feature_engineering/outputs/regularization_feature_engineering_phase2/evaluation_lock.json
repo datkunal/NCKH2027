@@ -1,0 +1,86 @@
+{
+  "features_sha256": "083537a151fe9d73e217f40623aea82f2a70a6ea865a5ef3ac2ad2c062640527",
+  "sample_sha256": "0050010aca5a1bff21ebdbea1fa55b6a3f9bbe838230c122cb18a7c8df3e938a",
+  "mandatory": [
+    "region_MRD",
+    "region_NCC",
+    "region_NMM",
+    "region_RRD",
+    "region_SE",
+    "treatment_year_2017",
+    "treatment_year_2018",
+    "treatment_year_2019",
+    "treatment_year_2020",
+    "treatment_year_2021",
+    "treatment_year_2022",
+    "treatment_year_2023",
+    "lag__log1p_grdp_real_pc",
+    "lag__grdp_growth_index",
+    "lag__log1p_population",
+    "lag__urbanization_rate",
+    "lag__trained_labor_rate",
+    "lag__budget_rev_domestic_to_grdp",
+    "lag__invest_to_grdp",
+    "lag__state_investment_share",
+    "lag__share_grdp_agri",
+    "lag__share_grdp_ind"
+  ],
+  "moderators": [
+    "lag__urbanization_rate",
+    "lag__log1p_grdp_real_pc",
+    "lag__trained_labor_rate",
+    "lag__invest_to_grdp",
+    "lag__share_grdp_ind"
+  ],
+  "numerical_configuration": {
+    "seeds": [
+      20261225,
+      20261226
+    ],
+    "outer_folds": 3,
+    "inner_folds": 3,
+    "alphas": [
+      1.0,
+      0.5,
+      0.2,
+      0.1,
+      0.05,
+      0.02,
+      0.01,
+      0.005,
+      0.002
+    ],
+    "elastic_net_l1_ratios": [
+      0.2,
+      0.5,
+      0.8
+    ],
+    "max_missing_fraction": 0.6,
+    "selection_tolerance": 1e-06,
+    "solver_max_iter": 50000,
+    "solver_tolerance": 1e-05,
+    "nuisance_forest": {
+      "n_estimators": 120,
+      "min_samples_leaf": 10,
+      "max_depth": 6,
+      "max_features": 1.0,
+      "n_jobs": 1
+    },
+    "causal_forest": {
+      "n_estimators": 400,
+      "min_samples_leaf": 12,
+      "max_depth": 5,
+      "max_features": "sqrt",
+      "max_samples": 0.45,
+      "honest": true,
+      "inference": false,
+      "fit_intercept": false,
+      "min_var_fraction_leaf": 0.01,
+      "n_jobs": 1
+    },
+    "outcome_definition": "official_real_grdp_growth_index_t_plus_1_minus_100",
+    "treatment_definition": "100_times_invest_state_t_divided_by_invest_total_t",
+    "estimand_status": "exploratory_conditional_partial_slope_requires_identification_review"
+  },
+  "model_source_sha256": "52f0d2586c1b43302b82cbeaa6e332ac7173a277251523b84094a3750084cf58"
+}

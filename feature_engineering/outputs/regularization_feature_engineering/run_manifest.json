@@ -1,0 +1,102 @@
+{
+  "started_utc": "2026-12-25T07:20:56.601850+00:00",
+  "completed_utc": "2026-12-25T07:22:06.032297+00:00",
+  "seconds": 69.43045091629028,
+  "python": "3.12.3 (main, Dec 15 2026, 18:28:39) [GCC 13.3.0]",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "git_head": "fe8757d32e0dda9a073384f6c96ba54a830c5953",
+  "git_dirty": true,
+  "config": {
+    "seeds": [
+      20261225,
+      20261226
+    ],
+    "outer_folds": 3,
+    "inner_folds": 3,
+    "alphas": [
+      1.0,
+      0.5,
+      0.2,
+      0.1,
+      0.05,
+      0.02,
+      0.01,
+      0.005,
+      0.002
+    ],
+    "elastic_net_l1_ratios": [
+      0.2,
+      0.5,
+      0.8
+    ],
+    "max_missing_fraction": 0.6,
+    "selection_tolerance": 1e-06,
+    "solver_max_iter": 50000,
+    "solver_tolerance": 1e-05,
+    "nuisance_forest": {
+      "n_estimators": 120,
+      "min_samples_leaf": 10,
+      "max_depth": 6,
+      "max_features": 1.0,
+      "n_jobs": 1
+    },
+    "causal_forest": {
+      "n_estimators": 400,
+      "min_samples_leaf": 12,
+      "max_depth": 5,
+      "max_features": "sqrt",
+      "max_samples": 0.45,
+      "honest": true,
+      "inference": false,
+      "fit_intercept": false,
+      "min_var_fraction_leaf": 0.01,
+      "n_jobs": 1
+    },
+    "recommendation_rule": "elastic_net_union_plus_design_controls_plus_prespecified_moderators",
+    "outcome_definition": "official_real_grdp_growth_index_t_plus_1_minus_100",
+    "treatment_definition": "100_times_invest_state_t_divided_by_invest_total_t",
+    "estimand_status": "exploratory_conditional_partial_slope_requires_identification_review"
+  },
+  "original_snapshot_sha256": {
+    ".gitignore": "36ecf1aeb34ebe6d952f71bfcd53d90a492a8f02c91713ec79219165aa6bde1e",
+    "requirements.txt": "87d97a7806566ca6623194b0c3e28c43bc22ce49d8fff29ef3abbeb56d27305f",
+    "scripts/02_check_base.py": "3f194a007fcd2737c5cc8fcb5116d78598ed4ad1e9febd9ad32e14b3b5fde0d6",
+    "scripts/03_clean.py": "bcce56befa6c5fc6fb9f3cc1830eab311ffa9631a1b0399896587db693bc15ad",
+    "scripts/01_build_base.py": "3e3b99a7652e72e331863226168fffcfdd805fded0506c80f3a775e76a26bd7e",
+    "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/eda.py": "61635015ea955894591dabfaf01f65585e313850273ed10fce14021d0ea293d1",
+    "notebooks/02_eda_processed.ipynb": "ab65e674f41f94f2f8bf1c5b3e3abffa95ff80fac2cb761d61a7d45cd2b8ac33",
+    "notebooks/01_eda_base.ipynb": "1fe247a2401b44eaea99115e7ac66882ae7728f2291f8f7f9b85724084030969",
+    "data/processed/observations_clean.csv": "724a20953acd6d6ac630d50b7843d8aaedccccf61004c064d71fa2973067ca80",
+    "data/processed/panel_clean.csv": "a871a17f32b78d8bad1bf71c0e95b615330ad2422827681ca1ed1263d115bcc4",
+    "data/processed/corrections.csv": "e1f4fb43af2158d3b94864769de7896fa36d1e21f670444e43cf851548a5366a",
+    "data/raw/GSO_Sach_63_tinh_2015_18.pdf": "3f5cebbc5eba892c0f82498e02f9748b86bda18cc4ffe795ca1ecd5e710d25fe",
+    "data/raw/GSO_Sach_63_tinh_2020_24.pdf": "14f79697314b45906a41a39b3f24c0ac3c1596b79d8511037facab8be220d28c",
+    "data/raw/GSO_Sach_63_tinh_2016_21.pdf": "45aa77ccf47b122ebf4f36cd3f6c92e759ecb06c0cdeecdb500a60482d46ecb0",
+    "data/interim/base/observations.csv": "fd9be5c44e7ad0fe025be074964e3f05f021ad941d75cf89c218ff0cd09c0886",
+    "data/interim/base/panel_wide.csv": "d0a42ebd112cee4290dc818ac0607860d752567e2c71ec17163dee6739aac69f",
+    "data/interim/base/provinces.csv": "237e60b15286539704dcf6a0f9a6e255d692243ff601bddaafce1d0e927683b2",
+    "data/interim/base/indicators.csv": "ac14058934af3b92b5b40800313450aef49ab29e3efceb63ffac0663340eac4d",
+    "data/interim/extracted/gso_extracted.xlsx": "c537863f2443427dc95d23c74622a54ee8e2d4909e4efa88496b7c15f18ceec4"
+  },
+  "input_sha256": {
+    "provinces.csv": "237e60b15286539704dcf6a0f9a6e255d692243ff601bddaafce1d0e927683b2",
+    "observations_clean.csv": "724a20953acd6d6ac630d50b7843d8aaedccccf61004c064d71fa2973067ca80",
+    "panel_clean.csv": "a871a17f32b78d8bad1bf71c0e95b615330ad2422827681ca1ed1263d115bcc4",
+    "corrections.csv": "e1f4fb43af2158d3b94864769de7896fa36d1e21f670444e43cf851548a5366a",
+    "indicators.csv": "ac14058934af3b92b5b40800313450aef49ab29e3efceb63ffac0663340eac4d"
+  },
+  "source_sha256": {
+    "src/reports.py": "47f63dd548e2416b9dfe2478a7205c0cd2943432ef998b298374e59e95c799d3",
+    "src/modeling.py": "094943d88fa63b5a53ff3121476377d6e9082065360ce8c6dd427b6f945ee947",
+    "src/dag.py": "cb0a7130c4f725b6a58504e6ebd8ecd9090bf2d8759e20c7ff79988687922d7e",
+    "src/delivery.py": "f1cbdf6450a91e930f684631adcfa094bad1843ed08cd78eb0281477866fdce9",
+    "src/data_pipeline.py": "8f2e682bafaa6a9ad605c6a40a103a0919d56ccab4d36000e845289a9c501038"
+  },
+  "reference_pdf_sha256": {
+    "02_Introduction_DML_Ahrens.pdf": "a659124219a8c6dec004fa2bae4718b03813b6d8717329131449a88f3f6aec64",
+    "12_Economic_Policy_Application_Tang_Zhou_2025.pdf": "90264e46d79aa00c45440ef8bc81b469142c78f605d6272a4162ae63ae814b35"
+  },
+  "original_snapshot_unchanged": true,
+  "external_data_uploaded": false
+}

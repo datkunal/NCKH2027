@@ -1,0 +1,66 @@
+{
+  "mandatory_design_controls": [
+    "region_MRD",
+    "region_NCC",
+    "region_NMM",
+    "region_RRD",
+    "region_SE",
+    "treatment_year_2017",
+    "treatment_year_2018",
+    "treatment_year_2019",
+    "treatment_year_2020",
+    "treatment_year_2021",
+    "treatment_year_2022",
+    "treatment_year_2023"
+  ],
+  "mandatory_economic_assumed": [
+    "lag__log1p_grdp_real_pc",
+    "lag__grdp_growth_index",
+    "lag__log1p_population",
+    "lag__urbanization_rate",
+    "lag__trained_labor_rate",
+    "lag__budget_rev_domestic_to_grdp",
+    "lag__invest_to_grdp",
+    "lag__state_investment_share",
+    "lag__share_grdp_agri",
+    "lag__share_grdp_ind"
+  ],
+  "mandatory_economic_confirmed": [],
+  "mentor_status": "REQUIRES HUMAN CONFIRMATION",
+  "penalty_policy": "All columns including mandatory controls are penalized in Lasso/EN predictive regressions; protected columns forced back into both downstream feature sets. This is not unpenalized post-double-selection.",
+  "potential_moderators": [
+    "lag__urbanization_rate",
+    "lag__log1p_grdp_real_pc",
+    "lag__trained_labor_rate",
+    "lag__invest_to_grdp",
+    "lag__share_grdp_ind"
+  ],
+  "quarantined": {
+    "lag__sex_ratio": "No defensible D/Y mechanism established; demographic proxy may encode omitted composition.",
+    "lag__birth_rate": "No specific one-year investment-allocation/growth mechanism established.",
+    "lag__death_rate": "Health/shock proxy without resolved adjustment role.",
+    "lag__tfr": "Long demographic horizon; short-run adjustment role unresolved.",
+    "lag__infant_mortality": "Potential health/service proxy; role not established.",
+    "lag__life_expectancy": "Slow health proxy with incomplete measurement; short-run role unresolved.",
+    "lag__vaccination_rate": "Child health service coverage is not contemporaneous productive human capital; role unresolved.",
+    "lag__log1p_fixed_phone_subs": "Legacy technology proxy strongly dependent on adoption/time; allocation role unresolved.",
+    "lag__grdp_real_growth": "Growth from levels has verified numerical discrepancies; use official historical growth index instead.",
+    "lag__log1p_grdp_current_tax": "Known source convention changes for net taxes in original correction log; comparability unresolved."
+  },
+  "additional_indicator": "CT0009 agricultural land share",
+  "candidate_adjustment": "Eligible lagged economic covariates, protected core and region/year; not proven sufficient",
+  "mediators_excluded": "All post-treatment infrastructure/productivity responses at t/t+1",
+  "colliders": "Selection into project approval/reporting could be a collider; not observed/conditioned on; roles of weak proxies remain uncertain",
+  "identification": "Conditional exchangeability/consistency/overlap/no interference not verified",
+  "tradeoff": {
+    "status": "PROVISIONAL; not mentor-approved or preregistered",
+    "relative_loss_tolerances": [
+      0.01,
+      0.02,
+      0.05
+    ],
+    "minimum_dimension_reduction": 0.3,
+    "primary_rule": "Prefer most compact regularized procedure with mean relative R-loss increase <=2% in BOTH models and protected-core coverage; retain Full alternative; report conditional bootstrap uncertainty; no formal noninferiority",
+    "known_phase1_results": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "validated_at_utc": "2026-12-25T10:00:33.429160+00:00",
+  "regression_tests_passed": 20,
+  "phase1_tests": 9,
+  "phase2_tests": 11,
+  "pdf_pages": 23,
+  "report_sections": 18,
+  "numbered_equations": 19,
+  "all_phase1_phase2_losses_verified": true,
+  "economic_feature_rows": 21,
+  "original_and_phase1_preserved": true,
+  "v1_and_v2_pdfs_preserved": true,
+  "baseline_model_source_unchanged": true,
+  "compilation_errors": [],
+  "report_sha256": "7dd90672978723d1302742ad2e213774ed87744fc9cb3c7e5f0c42866f6b554d",
+  "model_refits_performed": false,
+  "status": "AUTOMATED_CHECKS_PASSED",
+  "interpretation": "Final engineering consolidation; causal assumptions remain provisional."
+}

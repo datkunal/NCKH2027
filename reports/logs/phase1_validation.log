@@ -1,0 +1,14 @@
+test_acyclic_and_detect_cycle (test_pipeline.AlignmentTests.test_acyclic_and_detect_cycle) ... ok
+test_calendar_gaps_and_province_separation (test_pipeline.AlignmentTests.test_calendar_gaps_and_province_separation) ... ok
+test_grouped_folds (test_pipeline.AlignmentTests.test_grouped_folds) ... ok
+test_score_and_cluster_se_independent_statsmodels (test_pipeline.AlignmentTests.test_score_and_cluster_se_independent_statsmodels) ... ok
+test_all_experiments_and_shared_residuals (test_pipeline.OutputTests.test_all_experiments_and_shared_residuals) ... ok
+test_dataset_alignment_and_formula_independently (test_pipeline.OutputTests.test_dataset_alignment_and_formula_independently) ... ok
+test_lagged_candidates_not_future_values (test_pipeline.OutputTests.test_lagged_candidates_not_future_values) ... ok
+test_original_snapshot_unchanged (test_pipeline.OutputTests.test_original_snapshot_unchanged) ... ok
+test_required_deliverables_and_real_pdf (test_pipeline.OutputTests.test_required_deliverables_and_real_pdf) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 3.683s
+
+OK

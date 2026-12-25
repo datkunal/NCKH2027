@@ -1,0 +1,8 @@
+node,label,role,economic_reasoning_status
+C,Pre-treatment context X(t-1),Observed candidate adjustment set; roles unconfirmed,PLAUSIBLE
+H,Investment history D(t-1),Historical treatment; conditions the one-year estimand,PLAUSIBLE
+R,Region + calendar,"Mandatory design controls, not province fixed effects",PLAUSIBLE
+U,Unobserved province/time shocks,Latent; exchangeability not established,PLAUSIBLE
+D,State investment share D(t),"Continuous treatment, percentage points",PLAUSIBLE
+M,Infrastructure / productivity after D,Hypothesized mediators; excluded,PLAUSIBLE
+Y,Total real GRDP growth Y(t+1),Official real-GRDP growth index minus 100,PLAUSIBLE

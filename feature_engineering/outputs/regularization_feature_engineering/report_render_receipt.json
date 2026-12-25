@@ -1,0 +1,7 @@
+{
+  "action": "Regenerated report layout only: compact NA-aware numeric cells and headings kept with following content",
+  "source_sha256": "c7b1c76b749d65f3807a32bc6ff58227b48c7ac58aa934349b6b4b2c0e4edb27",
+  "report_pdf_sha256": "428215193b6f99bb300a90cf8a24f49a76f2dfea0a76c0719e860aa4cc6b973f",
+  "numerical_results_unchanged": true,
+  "visual_review": "DAG, figures and report result/DAG pages inspected"
+}

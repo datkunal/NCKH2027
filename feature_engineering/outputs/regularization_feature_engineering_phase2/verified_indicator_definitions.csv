@@ -1,0 +1,5 @@
+indicator_id,section,name_vi,name_en,unit,path_vi,level,first_year,last_year,n_provinces,n_obs,n_preliminary,n_series_break,n_sources,coverage_pct,panel_var,unit_note
+CT0054,TỔNG SẢN PHẨM TRÊN ĐỊA BÀN (GRDP),Theo giá so sánh 2010 (Tỷ đồng),At constant 2010 prices (Bill. dongs),Tỷ đồng,TỔNG SẢN PHẨM TRÊN ĐỊA BÀN (GRDP) → Theo giá so sánh 2010 (Tỷ đồng),2,2015,2024,63,630,63,15,3,100.0,grdp_real,
+CT0064,CHỈ SỐ PHÁT TRIỂN GRDP THEO GIÁ SO SÁNH 2010 (%),CHỈ SỐ PHÁT TRIỂN GRDP THEO GIÁ SO SÁNH 2010 (%),INDEX OF GRDP AT CONSTANT 2010 PRICES (%),%,CHỈ SỐ PHÁT TRIỂN GRDP THEO GIÁ SO SÁNH 2010 (%),1,2015,2024,63,627,63,4,3,99.5,grdp_growth_index,
+CT0375,ĐẦU TƯ,Vốn đầu tư thực hiện trên địa bàn theo giá hiện hành (Tỷ đồng),Investment at current prices (Bill. dongs),Tỷ đồng,ĐẦU TƯ → Vốn đầu tư thực hiện trên địa bàn theo giá hiện hành (Tỷ đồng),2,2015,2024,63,630,63,19,2,100.0,invest_total,
+CT0376,ĐẦU TƯ,Khu vực Nhà nước,State,Tỷ đồng,ĐẦU TƯ → Vốn đầu tư thực hiện trên địa bàn theo giá hiện hành (Tỷ đồng) → Khu vực Nhà nước,3,2015,2024,63,630,63,5,2,100.0,invest_state,

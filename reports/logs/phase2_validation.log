@@ -1,0 +1,16 @@
+test_additional_land_indicator (test_phase2.Phase2Tests.test_additional_land_indicator) ... ok
+test_calibration_independent_regression (test_phase2.Phase2Tests.test_calibration_independent_regression) ... ok
+test_dag_nodes_edges_acyclic (test_phase2.Phase2Tests.test_dag_nodes_edges_acyclic) ... ok
+test_exact_alignment_and_protected_quarantine (test_phase2.Phase2Tests.test_exact_alignment_and_protected_quarantine) ... ok
+test_fold_metrics_aggregate (test_phase2.Phase2Tests.test_fold_metrics_aggregate) ... ok
+test_inner_scaling_training_only (test_phase2.Phase2Tests.test_inner_scaling_training_only) ... ok
+test_paired_loss_and_shared_reference (test_phase2.Phase2Tests.test_paired_loss_and_shared_reference) ... ok
+test_preservation (test_phase2.Phase2Tests.test_preservation) ... ok
+test_pure_selection_frequency_and_stability (test_phase2.Phase2Tests.test_pure_selection_frequency_and_stability) ... ok
+test_report_structure_fonts_and_outputs (test_phase2.Phase2Tests.test_report_structure_fonts_and_outputs) ... ok
+test_sample_definitions_and_temporal_embargo (test_phase2.Phase2Tests.test_sample_definitions_and_temporal_embargo) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.752s
+
+OK

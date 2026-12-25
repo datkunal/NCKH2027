@@ -1,0 +1,111 @@
+node,label,role,time,eligible,mandatory_economic_assumed,evidence_status
+lag__log1p_area_total,TỔNG DIỆN TÍCH ĐẤT TỰ NHIÊN (Nghìn ha),candidate adjustment/prognostic; provisional,t-1,True,False,PLAUSIBLE
+lag__log1p_population,DÂN SỐ (Nghìn người),ASSUMED_MANDATORY_ECONOMIC_CONFOUNDER; mentor approval pending,t-1,True,True,PLAUSIBLE
+lag__log1p_population_urban,"DÂN SỐ (Nghìn người) → Phân theo thành thị, nông thôn → Thành thị",candidate adjustment/prognostic; provisional,t-1,True,False,PLAUSIBLE
+lag__log1p_population_density,MẬT ĐỘ DÂN SỐ (Người/km2),candidate adjustment/prognostic; provisional,t-1,True,False,PLAUSIBLE
+lag__sex_ratio,DÂN SỐ (Nghìn người) → Tỷ số giới tính của dân số (Số nam/100 nữ),QUARANTINED; unresolved role or comparability,t-1,False,False,UNEXPLAINED
+lag__birth_rate,DÂN SỐ (Nghìn người) → Tỷ suất sinh thô (‰),QUARANTINED; unresolved role or comparability,t-1,False,False,UNEXPLAINED
+lag__death_rate,DÂN SỐ (Nghìn người) → Tỷ suất chết thô (‰),QUARANTINED; unresolved role or comparability,t-1,False,False,UNEXPLAINED
+lag__tfr,DÂN SỐ (Nghìn người) → Tổng tỷ suất sinh (Số con/phụ nữ),QUARANTINED; unresolved role or comparability,t-1,False,False,UNEXPLAINED
+lag__infant_mortality,DÂN SỐ (Nghìn người) → Tỷ suất chết của trẻ em dưới một tuổi (Trẻ em dưới 1 tuổi tử vong/1000 trẻ em sinh ra sống),QUARANTINED; unresolved role or comparability,t-1,False,False,UNEXPLAINED
+lag__in_migration_rate,DÂN SỐ (Nghìn người) → Tỷ suất nhập cư (‰),candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__out_migration_rate,DÂN SỐ (Nghìn người) → Tỷ suất xuất cư (‰),Proxy/prognostic,t-1,True,False,PLAUSIBLE
+lag__life_expectancy,DÂN SỐ (Nghìn người) → Tuổi thọ trung bình tính từ lúc sinh (Năm),QUARANTINED; unresolved role or comparability,t-1,False,False,UNEXPLAINED
+lag__literacy_rate,DÂN SỐ (Nghìn người) → Tỷ lệ dân số từ 15 tuổi trở lên biết chữ (%),Human-capital proxy/prognostic,t-1,True,False,PLAUSIBLE
+lag__log1p_labor_force,LAO ĐỘNG → Lực lượng lao động từ 15 tuổi trở lên (Nghìn người),candidate adjustment/prognostic; provisional,t-1,True,False,PLAUSIBLE
+lag__log1p_employed,LAO ĐỘNG → Số lao động có việc làm trong nền kinh tế (Nghìn người),candidate adjustment/prognostic; provisional,t-1,True,False,PLAUSIBLE
+lag__log1p_employed_agri,"LAO ĐỘNG → Phân theo khu vực kinh tế → Nông, lâm nghiệp và thủy sản",candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_employed_ind,LAO ĐỘNG → Phân theo khu vực kinh tế → Công nghiệp và xây dựng,candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_employed_serv,LAO ĐỘNG → Phân theo khu vực kinh tế → Dịch vụ,candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__trained_labor_rate,LAO ĐỘNG → Tỷ lệ lao động từ 15 tuổi trở lên đã qua đào tạo (%),ASSUMED_MANDATORY_ECONOMIC_CONFOUNDER; mentor approval pending; prespecified potential moderator,t-1,True,True,PLAUSIBLE
+lag__unemployment_rate,LAO ĐỘNG → Tỷ lệ thất nghiệp trong độ tuổi lao động (%),candidate adjustment/prognostic; provisional,t-1,True,False,PLAUSIBLE
+lag__underemployment_rate,LAO ĐỘNG → Tỷ lệ thiếu việc làm trong độ tuổi lao động (%),candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_grdp_current,TỔNG SẢN PHẨM TRÊN ĐỊA BÀN (GRDP) → Theo giá hiện hành (Tỷ đồng),candidate adjustment/prognostic; provisional,t-1,True,False,PLAUSIBLE
+lag__log1p_grdp_current_agri,"TỔNG SẢN PHẨM TRÊN ĐỊA BÀN (GRDP) → Theo giá hiện hành (Tỷ đồng) → Nông, lâm nghiệp và thủy sản",candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_grdp_current_ind,TỔNG SẢN PHẨM TRÊN ĐỊA BÀN (GRDP) → Theo giá hiện hành (Tỷ đồng) → Công nghiệp và xây dựng,candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_grdp_current_serv,TỔNG SẢN PHẨM TRÊN ĐỊA BÀN (GRDP) → Theo giá hiện hành (Tỷ đồng) → Dịch vụ,candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_grdp_current_tax,TỔNG SẢN PHẨM TRÊN ĐỊA BÀN (GRDP) → Theo giá hiện hành (Tỷ đồng) → Thuế sản phẩm trừ trợ cấp sản phẩm,QUARANTINED; unresolved role or comparability,t-1,False,False,UNEXPLAINED
+lag__log1p_grdp_real,TỔNG SẢN PHẨM TRÊN ĐỊA BÀN (GRDP) → Theo giá so sánh 2010 (Tỷ đồng),candidate adjustment/prognostic; provisional,t-1,True,False,PLAUSIBLE
+lag__log1p_grdp_real_agri,"TỔNG SẢN PHẨM TRÊN ĐỊA BÀN (GRDP) → Theo giá so sánh 2010 (Tỷ đồng) → Nông, lâm nghiệp và thủy sản",candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_grdp_real_ind,TỔNG SẢN PHẨM TRÊN ĐỊA BÀN (GRDP) → Theo giá so sánh 2010 (Tỷ đồng) → Công nghiệp và xây dựng,candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_grdp_real_serv,TỔNG SẢN PHẨM TRÊN ĐỊA BÀN (GRDP) → Theo giá so sánh 2010 (Tỷ đồng) → Dịch vụ,candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__grdp_growth_index,CHỈ SỐ PHÁT TRIỂN GRDP THEO GIÁ SO SÁNH 2010 (%),ASSUMED_MANDATORY_ECONOMIC_CONFOUNDER; mentor approval pending,t-1,True,True,PLAUSIBLE
+lag__log1p_budget_rev_domestic,"TÀI CHÍNH, NGÂN HÀNG → Thu ngân sách Nhà nước (Tỷ đồng) → Tổng thu ngân sách Nhà nước → Thu nội địa",candidate adjustment/prognostic; provisional,t-1,True,False,PLAUSIBLE
+lag__log1p_budget_exp_dev_invest,"TÀI CHÍNH, NGÂN HÀNG → Chi ngân sách Nhà nước (Tỷ đồng) → Chi cân đối ngân sách → Chi đầu tư phát triển",candidate adjustment/prognostic; provisional,t-1,True,False,PLAUSIBLE
+lag__log1p_social_ins_members,BẢO HIỂM → Số người tham gia bảo hiểm (Nghìn người) → Bảo hiểm xã hội,candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_health_ins_members,BẢO HIỂM → Số người tham gia bảo hiểm (Nghìn người) → Bảo hiểm y tế,candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_unemp_ins_members,BẢO HIỂM → Số người tham gia bảo hiểm (Nghìn người) → Bảo hiểm thất nghiệp,candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_invest_total,ĐẦU TƯ → Vốn đầu tư thực hiện trên địa bàn theo giá hiện hành (Tỷ đồng),candidate adjustment/prognostic; provisional,t-1,True,False,PLAUSIBLE
+lag__log1p_invest_state,ĐẦU TƯ → Vốn đầu tư thực hiện trên địa bàn theo giá hiện hành (Tỷ đồng) → Khu vực Nhà nước,candidate adjustment/prognostic; provisional,t-1,True,False,PLAUSIBLE
+lag__log1p_invest_nonstate,ĐẦU TƯ → Vốn đầu tư thực hiện trên địa bàn theo giá hiện hành (Tỷ đồng) → Khu vực ngoài Nhà nước,candidate adjustment/prognostic; provisional,t-1,True,False,PLAUSIBLE
+lag__log1p_invest_fdi,ĐẦU TƯ → Vốn đầu tư thực hiện trên địa bàn theo giá hiện hành (Tỷ đồng) → Khu vực có vốn đầu tư trực tiếp nước ngoài,candidate adjustment/prognostic; provisional,t-1,True,False,PLAUSIBLE
+lag__log1p_fdi_projects,ĐẦU TƯ → Đầu tư trực tiếp của nước ngoài → Số dự án được cấp phép (Dự án),Investment-demand proxy,t-1,True,False,PLAUSIBLE
+lag__signedlog_fdi_registered_usd,ĐẦU TƯ → Đầu tư trực tiếp của nước ngoài → Vốn đăng ký (Triệu đô la Mỹ),candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_firms_new,"DOANH NGHIỆP, HỢP TÁC XÃ VÀ CƠ SỞ KINH TẾ CÁ THỂ PHI NÔNG NGHIỆP → Số doanh nghiệp đăng ký thành lập mới (Doanh nghiệp)",candidate adjustment/prognostic; provisional,t-1,True,False,PLAUSIBLE
+lag__log1p_firms_active,"DOANH NGHIỆP, HỢP TÁC XÃ VÀ CƠ SỞ KINH TẾ CÁ THỂ PHI NÔNG NGHIỆP → Một số chỉ tiêu của doanh nghiệp đang hoạt động có kết quả sản xuất kinh doanh → Số doanh nghiệp đang hoạt động tại thời điểm 31/12 (Doanh nghiệp)",candidate adjustment/prognostic; provisional,t-1,True,False,PLAUSIBLE
+lag__log1p_firm_workers,"DOANH NGHIỆP, HỢP TÁC XÃ VÀ CƠ SỞ KINH TẾ CÁ THỂ PHI NÔNG NGHIỆP → Một số chỉ tiêu của doanh nghiệp đang hoạt động có kết quả sản xuất kinh doanh → Tổng số lao động trong các doanh nghiệp (Người)",candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_firm_capital,"DOANH NGHIỆP, HỢP TÁC XÃ VÀ CƠ SỞ KINH TẾ CÁ THỂ PHI NÔNG NGHIỆP → Một số chỉ tiêu của doanh nghiệp đang hoạt động có kết quả sản xuất kinh doanh → Vốn sản xuất kinh doanh bình quân năm của các doanh nghiệp (Tỷ đồng)",candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_firm_avg_income,"DOANH NGHIỆP, HỢP TÁC XÃ VÀ CƠ SỞ KINH TẾ CÁ THỂ PHI NÔNG NGHIỆP → Một số chỉ tiêu của doanh nghiệp đang hoạt động có kết quả sản xuất kinh doanh → Thu nhập bình quân một tháng của người lao động trong doanh nghiệp (Nghìn đồng)",candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__signedlog_firm_profit,"DOANH NGHIỆP, HỢP TÁC XÃ VÀ CƠ SỞ KINH TẾ CÁ THỂ PHI NÔNG NGHIỆP → Một số chỉ tiêu của doanh nghiệp đang hoạt động có kết quả sản xuất kinh doanh → Lợi nhuận trước thuế của doanh nghiệp (Tỷ đồng)",Business-cycle proxy/prognostic,t-1,True,False,PLAUSIBLE
+lag__log1p_coops,"DOANH NGHIỆP, HỢP TÁC XÃ VÀ CƠ SỞ KINH TẾ CÁ THỂ PHI NÔNG NGHIỆP → Một số chỉ tiêu của doanh nghiệp đang hoạt động có kết quả sản xuất kinh doanh → Số hợp tác xã (HTX)",candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_household_biz,"DOANH NGHIỆP, HỢP TÁC XÃ VÀ CƠ SỞ KINH TẾ CÁ THỂ PHI NÔNG NGHIỆP → Một số chỉ tiêu của doanh nghiệp đang hoạt động có kết quả sản xuất kinh doanh → Số cơ sở kinh tế cá thể phi nông nghiệp (Cơ sở)",candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_household_biz_workers,"DOANH NGHIỆP, HỢP TÁC XÃ VÀ CƠ SỞ KINH TẾ CÁ THỂ PHI NÔNG NGHIỆP → Một số chỉ tiêu của doanh nghiệp đang hoạt động có kết quả sản xuất kinh doanh → Số lao động trong các cơ sở kinh tế cá thể phi nông nghiệp (Người)",candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__industrial_production_index,CÔNG NGHIỆP → Chỉ số sản xuất công nghiệp (%),Historical prognostic/structure proxy,t-1,True,False,PLAUSIBLE
+lag__log1p_retail_goods,THƯƠNG MẠI → Tổng mức bán lẻ hàng hóa và doanh thu dịch vụ tiêu dùng theo giá hiện hành (Tỷ đồng) → Bán lẻ hàng hóa,candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_retail_accom_food,"THƯƠNG MẠI → Tổng mức bán lẻ hàng hóa và doanh thu dịch vụ tiêu dùng theo giá hiện hành (Tỷ đồng) → Dịch vụ lưu trú, ăn uống",candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_passengers,VẬN TẢI → Số lượt hành khách vận chuyển của vận tải địa phương (Triệu lượt người),candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_freight,VẬN TẢI → Khối lượng hàng hóa vận chuyển của vận tải địa phương (Nghìn tấn),Infrastructure/activity proxy,t-1,True,False,PLAUSIBLE
+lag__log1p_housing_floor_area,XÂY DỰNG → Diện tích sàn xây dựng nhà ở hoàn thành trong năm phân theo loại nhà (Nghìn m2),Construction-cycle proxy,t-1,True,False,PLAUSIBLE
+lag__log1p_fishery_output,THỦY SẢN → Sản lượng thủy sản (Tấn),candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_timber_output,LÂM NGHIỆP → Sản lượng gỗ khai thác (Nghìn m3),candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_fixed_phone_subs,"BƯU CHÍNH, VIỄN THÔNG → Số thuê bao cố định (Nghìn thuê bao)",QUARANTINED; unresolved role or comparability,t-1,False,False,UNEXPLAINED
+lag__log1p_mobile_subs,"BƯU CHÍNH, VIỄN THÔNG → Số thuê bao di động (Nghìn thuê bao)",candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_internet_subs,"BƯU CHÍNH, VIỄN THÔNG → Số thuê bao internet (Nghìn thuê bao)",candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_preschool_students,GIÁO DỤC → Giáo dục mầm non → Số học sinh (Nghìn học sinh),candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_schools,GIÁO DỤC → Giáo dục phổ thông → Số trường (Trường),candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_classes,GIÁO DỤC → Giáo dục phổ thông → Số lớp học (Lớp),candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_teachers,GIÁO DỤC → Giáo dục phổ thông → Số giáo viên (Người),candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_students,GIÁO DỤC → Giáo dục phổ thông → Số học sinh (Nghìn học sinh),candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_hospitals,Y TẾ → Cơ sở khám chữa bệnh (Cơ sở) → Bệnh viện,candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_hospital_beds,Y TẾ → Giường bệnh (Giường),candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__log1p_doctors,Y TẾ → Nhân lực ngành y (Người) → Bác sĩ,candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__doctors_per_10k,Y TẾ → Bác sĩ bình quân 1 vạn dân (Người),candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__beds_per_10k,Y TẾ → Giường bệnh bình quân 1 vạn dân (Giường),candidate adjustment/prognostic; provisional,t-1,True,False,UNEXPLAINED
+lag__vaccination_rate,Y TẾ → Tỷ lệ trẻ em dưới 1 tuổi được tiêm chủng đầy đủ các loại vắc-xin (%),QUARANTINED; unresolved role or comparability,t-1,False,False,UNEXPLAINED
+lag__log1p_income_per_capita_month,MỨC SỐNG DÂN CƯ → Thu nhập bình quân đầu người một tháng theo giá hiện hành (Nghìn đồng),candidate adjustment/prognostic; provisional,t-1,True,False,PLAUSIBLE
+lag__poverty_rate,MỨC SỐNG DÂN CƯ → Tỷ lệ hộ nghèo (%),candidate adjustment/prognostic; provisional,t-1,True,False,PLAUSIBLE
+lag__log1p_grdp_pc,grdp_current/population,candidate adjustment/prognostic; provisional,t-1,True,False,PLAUSIBLE
+lag__log1p_grdp_real_pc,grdp_real/population,ASSUMED_MANDATORY_ECONOMIC_CONFOUNDER; mentor approval pending; prespecified potential moderator,t-1,True,True,PLAUSIBLE
+lag__log1p_labor_productivity,grdp_real/employed,candidate adjustment/prognostic; provisional,t-1,True,False,PLAUSIBLE
+lag__grdp_deflator,100*grdp_current/grdp_real,Price/composition proxy,t-1,True,False,PLAUSIBLE
+lag__urbanization_rate,100*population_urban/population,ASSUMED_MANDATORY_ECONOMIC_CONFOUNDER; mentor approval pending; prespecified potential moderator,t-1,True,True,PLAUSIBLE
+lag__invest_to_grdp,100*invest_total/grdp_current,ASSUMED_MANDATORY_ECONOMIC_CONFOUNDER; mentor approval pending; prespecified potential moderator,t-1,True,True,PLAUSIBLE
+lag__invest_fdi_to_grdp,100*invest_fdi/grdp_current,candidate adjustment/prognostic; provisional,t-1,True,False,PLAUSIBLE
+lag__budget_rev_domestic_to_grdp,100*budget_rev_domestic/grdp_current,ASSUMED_MANDATORY_ECONOMIC_CONFOUNDER; mentor approval pending,t-1,True,True,PLAUSIBLE
+lag__budget_exp_dev_invest_to_grdp,100*budget_exp_dev_invest/grdp_current,candidate adjustment/prognostic; provisional,t-1,True,False,PLAUSIBLE
+lag__internet_per_100,100*internet_subs/population,candidate adjustment/prognostic; provisional,t-1,True,False,PLAUSIBLE
+lag__students_per_teacher,1000*students/teachers,candidate adjustment/prognostic; provisional,t-1,True,False,PLAUSIBLE
+lag__grdp_real_growth,100*(grdp_real_t/grdp_real_t_minus_1-1),QUARANTINED; unresolved role or comparability,t-1,False,False,UNEXPLAINED
+lag__share_grdp_agri,share_grdp_agri,ASSUMED_MANDATORY_ECONOMIC_CONFOUNDER; mentor approval pending,t-1,True,True,PLAUSIBLE
+lag__share_grdp_ind,share_grdp_ind,ASSUMED_MANDATORY_ECONOMIC_CONFOUNDER; mentor approval pending; prespecified potential moderator,t-1,True,True,PLAUSIBLE
+lag__share_grdp_serv,share_grdp_serv,candidate adjustment/prognostic; provisional,t-1,True,False,PLAUSIBLE
+lag__share_employed_agri,share_employed_agri,candidate adjustment/prognostic; provisional,t-1,True,False,PLAUSIBLE
+lag__share_employed_ind,share_employed_ind,candidate adjustment/prognostic; provisional,t-1,True,False,PLAUSIBLE
+lag__state_investment_share,state_investment_share,ASSUMED_MANDATORY_ECONOMIC_CONFOUNDER; mentor approval pending; treatment history,t-1,True,True,PLAUSIBLE
+region_MRD,region_MRD,MANDATORY_DESIGN_CONTROL,time-invariant,True,False,NOT_APPLICABLE
+region_NCC,region_NCC,MANDATORY_DESIGN_CONTROL,time-invariant,True,False,NOT_APPLICABLE
+region_NMM,region_NMM,MANDATORY_DESIGN_CONTROL,time-invariant,True,False,NOT_APPLICABLE
+region_RRD,region_RRD,MANDATORY_DESIGN_CONTROL,time-invariant,True,False,NOT_APPLICABLE
+region_SE,region_SE,MANDATORY_DESIGN_CONTROL,time-invariant,True,False,NOT_APPLICABLE
+treatment_year_2017,treatment_year_2017,MANDATORY_DESIGN_CONTROL,calendar t; known ex ante,True,False,NOT_APPLICABLE
+treatment_year_2018,treatment_year_2018,MANDATORY_DESIGN_CONTROL,calendar t; known ex ante,True,False,NOT_APPLICABLE
+treatment_year_2019,treatment_year_2019,MANDATORY_DESIGN_CONTROL,calendar t; known ex ante,True,False,NOT_APPLICABLE
+treatment_year_2020,treatment_year_2020,MANDATORY_DESIGN_CONTROL,calendar t; known ex ante,True,False,NOT_APPLICABLE
+treatment_year_2021,treatment_year_2021,MANDATORY_DESIGN_CONTROL,calendar t; known ex ante,True,False,NOT_APPLICABLE
+treatment_year_2022,treatment_year_2022,MANDATORY_DESIGN_CONTROL,calendar t; known ex ante,True,False,NOT_APPLICABLE
+treatment_year_2023,treatment_year_2023,MANDATORY_DESIGN_CONTROL,calendar t; known ex ante,True,False,NOT_APPLICABLE
+lag__agricultural_land_share,Tỷ trọng đất nông nghiệp trong tổng diện tích tự nhiên,candidate adjustment/prognostic; provisional,t-1,True,False,PLAUSIBLE
+D,State investment share,treatment,t,,,
+Y,Total real GRDP growth,outcome,t+1,,,
+U,Unobserved province/time factors,latent confounder,,,,
+M,Post-treatment infrastructure/productivity,excluded mediator,,,,

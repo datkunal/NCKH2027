@@ -1,0 +1,16 @@
+2026-12-25T07:20:56.601923+00:00 START: copied-input audit and deterministic temporal construction
+2026-12-25T07:20:57.950021+00:00 Initial DAG saved before selection; 504 rows, 105 candidate columns
+2026-12-25T07:20:57.950322+00:00 seed=20261225 outer fold=1/3: selection and inner cross-fitting
+2026-12-25T07:21:08.937055+00:00 seed=20261225 fold=1 complete; features={'full': 103, 'lasso': 33, 'elastic_net': 29}
+2026-12-25T07:21:08.937164+00:00 seed=20261225 outer fold=2/3: selection and inner cross-fitting
+2026-12-25T07:21:19.626963+00:00 seed=20261225 fold=2 complete; features={'full': 103, 'lasso': 40, 'elastic_net': 47}
+2026-12-25T07:21:19.627071+00:00 seed=20261225 outer fold=3/3: selection and inner cross-fitting
+2026-12-25T07:21:30.293459+00:00 seed=20261225 fold=3 complete; features={'full': 103, 'lasso': 36, 'elastic_net': 28}
+2026-12-25T07:21:30.474695+00:00 seed=20261226 outer fold=1/3: selection and inner cross-fitting
+2026-12-25T07:21:41.837851+00:00 seed=20261226 fold=1 complete; features={'full': 103, 'lasso': 48, 'elastic_net': 49}
+2026-12-25T07:21:41.838004+00:00 seed=20261226 outer fold=2/3: selection and inner cross-fitting
+2026-12-25T07:21:53.233119+00:00 seed=20261226 fold=2 complete; features={'full': 103, 'lasso': 31, 'elastic_net': 33}
+2026-12-25T07:21:53.233228+00:00 seed=20261226 outer fold=3/3: selection and inner cross-fitting
+2026-12-25T07:22:04.028916+00:00 seed=20261226 fold=3 complete; features={'full': 103, 'lasso': 43, 'elastic_net': 42}
+2026-12-25T07:22:04.091552+00:00 Six experiments finished for both seeds. Final full-sample refit for handoff only.
+2026-12-25T07:22:06.122544+00:00 COMPLETE: 69.5s; original snapshot unchanged
