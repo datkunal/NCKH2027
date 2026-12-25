@@ -28,6 +28,10 @@ NCKH 2027/
     └── manuscript/            bản thảo
 ```
 
+Sơ đồ trên bao gồm cả các thư mục dự kiến dùng ở các bước sau. Repo không giữ
+file `.gitkeep`, nên các thư mục rỗng sẽ không xuất hiện khi clone. Tạo thư mục
+khi cần; ví dụ, chạy `mkdir -p data/model` trước khi lưu dữ liệu feature engineering.
+
 ## Luồng dữ liệu
 
 ```
