@@ -14,10 +14,10 @@ NCKH 2027/
 │   │   ├── extracted/         gso_extracted.xlsx – số liệu trích xuất từ 3 PDF
 │   │   └── base/              bộ dữ liệu nền: provinces, indicators, observations, panel_wide
 │   ├── processed/             panel_clean, observations_clean (đã làm sạch) + corrections (nhật ký sửa)
-│   └── model/                 dữ liệu đầu vào cho mô hình
-├── src/                       hàm dùng chung (eda.py: hàm cho hai notebook EDA)
+│   └── model/                 dữ liệu đầu vào mô hình (chưa có)
+├── src/                       hàm dùng chung: eda.py (hàm EDA)
 ├── scripts/                   code tạo dữ liệu, chạy theo số thứ tự
-├── notebooks/                 01_eda_base, 02_eda_processed (cùng cấu trúc); sau này: mô hình cơ sở, causal forest
+├── notebooks/                 01_eda_base, 02_eda_processed (cùng cấu trúc)
 ├── outputs/                   kết quả mô hình đã chạy (không đưa lên Git)
 ├── reports/
 │   ├── figures/               biểu đồ đưa vào bài
